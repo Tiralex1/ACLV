@@ -1,6 +1,6 @@
 {
   "nb_anime": 1183,
-  "nb_musique": 5519,
+  "nb_musique": 5515,
   "anime": [
     {
       "nom": "\"Omae Gotoki ga Maou ni Kateru to Omou na\" to Yuusha Party o Tsuihou Sareta node, Outo de Kimama ni Kurashitai",
@@ -21667,7 +21667,7 @@
       "nom": "Kami nomi zo Shiru Sekai: Megami-hen",
       "id": 15334,
       "mal_id": 16706,
-      "nb_musique": 22,
+      "nb_musique": 18,
       "musique": [
         {
           "type": "Opening",
@@ -21727,13 +21727,6 @@
         },
         {
           "type": "Ending",
-          "numero": 7,
-          "nom": "Kizuna no Yukue feat. Ayumi Takahara",
-          "artiste": "Ayana Taketatsu",
-          "lien": "https://eudist.animemusicquiz.com/euyk91.webm"
-        },
-        {
-          "type": "Ending",
           "numero": 8,
           "nom": "Kizuna no Yukue feat. Ayumi Takahara",
           "artiste": "Ayana Taketatsu",
@@ -21741,31 +21734,10 @@
         },
         {
           "type": "Ending",
-          "numero": 8,
-          "nom": "With...you...",
-          "artiste": "Saori Hayami",
-          "lien": "https://eudist.animemusicquiz.com/slmlzs.webm"
-        },
-        {
-          "type": "Ending",
-          "numero": 9,
-          "nom": "Kizuna no Yukue",
-          "artiste": "Jupiter no Shimai",
-          "lien": "https://eudist.animemusicquiz.com/w47v5x.webm"
-        },
-        {
-          "type": "Ending",
           "numero": 9,
           "nom": "With...you...",
           "artiste": "Saori Hayami",
           "lien": "https://eudist.animemusicquiz.com/slmlzs.webm"
-        },
-        {
-          "type": "Ending",
-          "numero": 10,
-          "nom": "Hajimete Koi o Shita Kioku",
-          "artiste": "2B PENCILS & Nao Toyama",
-          "lien": "https://eudist.animemusicquiz.com/l2uljl.webm"
         },
         {
           "type": "Ending",
@@ -29531,14 +29503,14 @@
           "numero": 0,
           "nom": "Yonagi (Special Arrange Version)",
           "artiste": "Momoko Seto & Yuki Wakai",
-          "lien": "https://eudist.animemusicquiz.com/tsdj4e.webm"
+          "lien": "https://eudist.animemusicquiz.com/un8hl9.webm"
         },
         {
           "type": "Insert Song",
           "numero": 0,
           "nom": "Yonagi (Special Arrange Version)",
           "artiste": "Momoko Seto & Yuki Wakai",
-          "lien": "https://eudist.animemusicquiz.com/un8hl9.webm"
+          "lien": "https://eudist.animemusicquiz.com/tsdj4e.webm"
         },
         {
           "type": "Insert Song",

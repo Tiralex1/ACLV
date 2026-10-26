@@ -1,6 +1,6 @@
 {
-  "nb_anime": 1177,
-  "nb_musique": 5468,
+  "nb_anime": 1183,
+  "nb_musique": 5519,
   "anime": [
     {
       "nom": "\"Omae Gotoki ga Maou ni Kateru to Omou na\" to Yuusha Party o Tsuihou Sareta node, Outo de Kimama ni Kurashitai",
@@ -2095,6 +2095,31 @@
       ]
     },
     {
+      "nom": "Ao no Hako Season 2",
+      "id": 35384,
+      "mal_id": 61323,
+      "nb_musique": 2,
+      "musique": [
+        {
+          "type": "Opening",
+          "numero": 1,
+          "nom": "Anata no Hana no Iro",
+          "artiste": "aiko",
+          "lien": "https://eudist.animemusicquiz.com/xt1a7f.webm"
+        },
+        {
+          "type": "Ending",
+          "numero": 1,
+          "nom": "blue in",
+          "artiste": "Elsewhere Kikou",
+          "lien": "https://eudist.animemusicquiz.com/xqul0m.webm"
+        }
+      ],
+      "genres": [
+          0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 0, 0
+      ]
+    },
+    {
       "nom": "Ao no Miburo",
       "id": 29882,
       "mal_id": 56647,
@@ -3454,7 +3479,7 @@
       "nom": "Black Bullet",
       "id": 15769,
       "mal_id": 20787,
-      "nb_musique": 9,
+      "nb_musique": 12,
       "musique": [
         {
           "type": "Opening",
@@ -3467,14 +3492,14 @@
           "type": "Ending",
           "numero": 1,
           "nom": "Tokohana",
-          "artiste": "Nagi Yanagi",
+          "artiste": "yanaginagi",
           "lien": "https://eudist.animemusicquiz.com/3upvu6.webm"
         },
         {
           "type": "Ending",
           "numero": 2,
           "nom": "Wasurenai Tame ni",
-          "artiste": "Nagi Yanagi",
+          "artiste": "yanaginagi",
           "lien": "https://eudist.animemusicquiz.com/6efzrm.webm"
         },
         {
@@ -3494,9 +3519,23 @@
         {
           "type": "Insert Song",
           "numero": 0,
-          "nom": "Crisis Point",
+          "nom": "Crisis Point -ascension-",
           "artiste": "Our Special Choir",
           "lien": "https://eudist.animemusicquiz.com/bsjdub.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Crisis Point -descension-",
+          "artiste": "Our Special Choir",
+          "lien": "https://eudist.animemusicquiz.com/bdwlgpatlb4bfdt5.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "dream alterna",
+          "artiste": "Our Special Choir",
+          "lien": "https://eudist.animemusicquiz.com/xy667v9itz3olvvr.webm"
         },
         {
           "type": "Insert Song",
@@ -3504,6 +3543,13 @@
           "nom": "Mirai*Girl",
           "artiste": "Tenchuu Girls",
           "lien": "https://eudist.animemusicquiz.com/kzs3ve.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Monolith -alterna-",
+          "artiste": "Our Special Choir",
+          "lien": "https://eudist.animemusicquiz.com/vh1smsselg8dy3nn.webm"
         },
         {
           "type": "Insert Song",
@@ -3750,6 +3796,45 @@
           "nom": "Inishie no Fukaki Inori",
           "artiste": "Megumi Han",
           "lien": "https://eudist.animemusicquiz.com/zqve7u.webm"
+        }
+      ],
+      "genres": [
+          1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+      ]
+    },
+    {
+      "nom": "Black Clover",
+      "id": 36880,
+      "mal_id": 61967,
+      "nb_musique": 4,
+      "musique": [
+        {
+          "type": "Opening",
+          "numero": 1,
+          "nom": "Kienai Riyuu",
+          "artiste": "WANIMA",
+          "lien": "https://eudist.animemusicquiz.com/1bumeg.webm"
+        },
+        {
+          "type": "Ending",
+          "numero": 1,
+          "nom": "Yellow Brick Road",
+          "artiste": "ONE OR EIGHT",
+          "lien": "https://eudist.animemusicquiz.com/zmzapl.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Black Rover",
+          "artiste": "VK Blanka",
+          "lien": "https://eudist.animemusicquiz.com/2plq99.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Grandeur",
+          "artiste": "Snow Man",
+          "lien": "https://eudist.animemusicquiz.com/y8qtwx.webm"
         }
       ],
       "genres": [
@@ -5351,7 +5436,7 @@
           "type": "Ending",
           "numero": 1,
           "nom": "homeward journey",
-          "artiste": "Nagi Yanagi",
+          "artiste": "yanaginagi",
           "lien": "https://eudist.animemusicquiz.com/g8nvxu.webm"
         }
       ],
@@ -8952,7 +9037,7 @@
       "nom": "Digimon Beatbreak",
       "id": 35250,
       "mal_id": 61269,
-      "nb_musique": 7,
+      "nb_musique": 8,
       "musique": [
         {
           "type": "Opening",
@@ -9002,6 +9087,13 @@
           "nom": "Edge of Limit",
           "artiste": "Yagitaro.",
           "lien": "https://eudist.animemusicquiz.com/chjo4h.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Tomorrow",
+          "artiste": "Chica",
+          "lien": "https://eudist.animemusicquiz.com/km8j6v.webm"
         }
       ],
       "genres": [
@@ -10004,7 +10096,7 @@
       "nom": "Dragon Ball Super",
       "id": 17006,
       "mal_id": 30694,
-      "nb_musique": 18,
+      "nb_musique": 19,
       "musique": [
         {
           "type": "Opening",
@@ -10096,6 +10188,13 @@
           "nom": "LAGRIMA",
           "artiste": "ONEPIXCEL",
           "lien": "https://eudist.animemusicquiz.com/n42vne.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Beerus no Kyouki",
+          "artiste": "Tokyo Konsei Gasshou-dan",
+          "lien": "https://eudist.animemusicquiz.com/z7l36c2tjf19lv0f.webm"
         },
         {
           "type": "Insert Song",
@@ -12643,7 +12742,7 @@
           "type": "Ending",
           "numero": 1,
           "nom": "Prism Communicate",
-          "artiste": "Hisako Kanemoto & Nao Touyama & Risa Taneda",
+          "artiste": "Hisako Kanemoto & Nao Toyama & Risa Taneda",
           "lien": "https://eudist.animemusicquiz.com/0du2xc.webm"
         },
         {
@@ -12675,7 +12774,7 @@
           "type": "Ending",
           "numero": 1,
           "nom": "Itsudatte Communication",
-          "artiste": "Hisako Kanemoto & Nao Touyama & Risa Taneda",
+          "artiste": "Hisako Kanemoto & Nao Toyama & Risa Taneda",
           "lien": "https://eudist.animemusicquiz.com/e5g7be.webm"
         }
       ],
@@ -13435,7 +13534,7 @@
       "nom": "Gekijouban Overlord: Shikkoku no Eiyuu",
       "id": 20398,
       "mal_id": 34428,
-      "nb_musique": 3,
+      "nb_musique": 4,
       "musique": [
         {
           "type": "Ending",
@@ -13443,6 +13542,13 @@
           "nom": "Laughter Slaughter",
           "artiste": "OxT",
           "lien": "https://eudist.animemusicquiz.com/6w3aq2.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Fushisha no Ou, Kourin",
+          "artiste": "Ainz Ooal Gown Gasshou-dan",
+          "lien": "https://eudist.animemusicquiz.com/jvlhpo6k24x6lurk.webm"
         },
         {
           "type": "Insert Song",
@@ -15475,7 +15581,7 @@
           "type": "Ending",
           "numero": 4,
           "nom": "Rainy veil",
-          "artiste": "Nagi Yanagi",
+          "artiste": "yanaginagi",
           "lien": "https://eudist.animemusicquiz.com/qedjx2.webm"
         },
         {
@@ -17343,7 +17449,7 @@
           "type": "Opening",
           "numero": 1,
           "nom": "Ano Hi no Kotoba",
-          "artiste": "Nao Touyama",
+          "artiste": "Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/ykkmod.webm"
         },
         {
@@ -18984,7 +19090,7 @@
           "type": "Ending",
           "numero": 1,
           "nom": "Samenai Mahou",
-          "artiste": "Nao Touyama",
+          "artiste": "Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/8mu66i.webm"
         },
         {
@@ -21136,7 +21242,7 @@
           "type": "Opening",
           "numero": 1,
           "nom": "Tomoshibi no Manimani",
-          "artiste": "Nao Touyama",
+          "artiste": "Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/10w3nm.webm"
         },
         {
@@ -21220,7 +21326,7 @@
           "type": "Insert Song",
           "numero": 0,
           "nom": "Haru-iro",
-          "artiste": "Nao Touyama",
+          "artiste": "Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/9jnm82.webm"
         }
       ],
@@ -21366,7 +21472,7 @@
           "type": "Ending",
           "numero": 4,
           "nom": "Happy Crescent",
-          "artiste": "Nao Touyama",
+          "artiste": "Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/ttfi1x.webm"
         },
         {
@@ -21380,7 +21486,7 @@
           "type": "Ending",
           "numero": 6,
           "nom": "Koi no Shirushi",
-          "artiste": "Kami nomi zo Shiri-tai feat. Nao Touyama",
+          "artiste": "Kami nomi zo Shiri-tai feat. Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/xarx4a.webm"
         },
         {
@@ -21401,7 +21507,7 @@
           "type": "Insert Song",
           "numero": 0,
           "nom": "ALL 4 YOU",
-          "artiste": "Nao Touyama",
+          "artiste": "Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/03juc1.webm"
         },
         {
@@ -21422,7 +21528,7 @@
           "type": "Insert Song",
           "numero": 0,
           "nom": "Happy Crescent",
-          "artiste": "Nao Touyama",
+          "artiste": "Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/ttfi1x.webm"
         },
         {
@@ -21436,14 +21542,14 @@
           "type": "Insert Song",
           "numero": 0,
           "nom": "Love Call",
-          "artiste": "Nao Touyama",
+          "artiste": "Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/saoo85.webm"
         },
         {
           "type": "Insert Song",
           "numero": 0,
           "nom": "LOVE KANON",
-          "artiste": "Nao Touyama",
+          "artiste": "Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/9fecjq.webm"
         },
         {
@@ -21462,7 +21568,7 @@
       "nom": "Kami nomi zo Shiru Sekai II",
       "id": 12375,
       "mal_id": 10080,
-      "nb_musique": 8,
+      "nb_musique": 9,
       "musique": [
         {
           "type": "Opening",
@@ -21502,6 +21608,13 @@
         {
           "type": "Insert Song",
           "numero": 0,
+          "nom": "Happy Crescent",
+          "artiste": "Nao Toyama",
+          "lien": "https://eudist.animemusicquiz.com/cbna43dtxjwi5934.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
           "nom": "HAPPYEND",
           "artiste": "Hiro Shimono & Sakura Tange",
           "lien": "https://eudist.animemusicquiz.com/63iypa.webm"
@@ -21510,14 +21623,14 @@
           "type": "Insert Song",
           "numero": 0,
           "nom": "Uraha Love",
-          "artiste": "Nao Touyama",
+          "artiste": "Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/qpbl61.webm"
         },
         {
           "type": "Insert Song",
           "numero": 0,
           "nom": "YES-TODAY",
-          "artiste": "Nao Touyama",
+          "artiste": "Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/rt1mdm.webm"
         }
       ],
@@ -21535,7 +21648,7 @@
           "type": "Opening",
           "numero": 1,
           "nom": "Natsu-iro Surprise",
-          "artiste": "Nao Touyama",
+          "artiste": "Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/vgrzmg.webm"
         },
         {
@@ -21554,7 +21667,7 @@
       "nom": "Kami nomi zo Shiru Sekai: Megami-hen",
       "id": 15334,
       "mal_id": 16706,
-      "nb_musique": 15,
+      "nb_musique": 22,
       "musique": [
         {
           "type": "Opening",
@@ -21567,7 +21680,7 @@
           "type": "Ending",
           "numero": 1,
           "nom": "Kizuna no Yukue feat. Kanon Nakagawa",
-          "artiste": "Nao Touyama",
+          "artiste": "Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/r66gmy.webm"
         },
         {
@@ -21602,12 +21715,26 @@
           "type": "Ending",
           "numero": 6,
           "nom": "Hitomi kara Snow",
-          "artiste": "Nao Touyama",
+          "artiste": "Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/a8d4cb.webm"
         },
         {
           "type": "Ending",
           "numero": 7,
+          "nom": "Hitomi kara Snow",
+          "artiste": "Nao Toyama",
+          "lien": "https://eudist.animemusicquiz.com/a8d4cb.webm"
+        },
+        {
+          "type": "Ending",
+          "numero": 7,
+          "nom": "Kizuna no Yukue feat. Ayumi Takahara",
+          "artiste": "Ayana Taketatsu",
+          "lien": "https://eudist.animemusicquiz.com/euyk91.webm"
+        },
+        {
+          "type": "Ending",
+          "numero": 8,
           "nom": "Kizuna no Yukue feat. Ayumi Takahara",
           "artiste": "Ayana Taketatsu",
           "lien": "https://eudist.animemusicquiz.com/euyk91.webm"
@@ -21628,9 +21755,30 @@
         },
         {
           "type": "Ending",
+          "numero": 9,
+          "nom": "With...you...",
+          "artiste": "Saori Hayami",
+          "lien": "https://eudist.animemusicquiz.com/slmlzs.webm"
+        },
+        {
+          "type": "Ending",
           "numero": 10,
           "nom": "Hajimete Koi o Shita Kioku",
-          "artiste": "2B PENCILS & Nao Touyama",
+          "artiste": "2B PENCILS & Nao Toyama",
+          "lien": "https://eudist.animemusicquiz.com/l2uljl.webm"
+        },
+        {
+          "type": "Ending",
+          "numero": 10,
+          "nom": "Kizuna no Yukue",
+          "artiste": "Jupiter no Shimai",
+          "lien": "https://eudist.animemusicquiz.com/w47v5x.webm"
+        },
+        {
+          "type": "Ending",
+          "numero": 11,
+          "nom": "Hajimete Koi o Shita Kioku",
+          "artiste": "2B PENCILS & Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/l2uljl.webm"
         },
         {
@@ -21643,6 +21791,20 @@
         {
           "type": "Insert Song",
           "numero": 0,
+          "nom": "Kanon 100%",
+          "artiste": "Nao Toyama",
+          "lien": "https://eudist.animemusicquiz.com/6274urr1huxgekoa.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Koi no Shirushi",
+          "artiste": "Kami nomi zo Shiri-tai",
+          "lien": "https://eudist.animemusicquiz.com/lm9chxi7sa906k6d.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
           "nom": "NAKED GENIUS",
           "artiste": "Saori Hayami",
           "lien": "https://eudist.animemusicquiz.com/mcvzvu.webm"
@@ -21651,14 +21813,14 @@
           "type": "Insert Song",
           "numero": 0,
           "nom": "Omoi wa Rain Rain",
-          "artiste": "Nao Touyama",
+          "artiste": "Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/fjio43.webm"
         },
         {
           "type": "Insert Song",
           "numero": 0,
           "nom": "YES-TODAY",
-          "artiste": "Nao Touyama",
+          "artiste": "Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/kwnyr7.webm"
         }
       ],
@@ -22180,14 +22342,14 @@
           "type": "Insert Song",
           "numero": 0,
           "nom": "Favorite Lover",
-          "artiste": "Aoi Yuuki, Sora Amamiya, Nao Touyama, Rie Takahashi",
+          "artiste": "Aoi Yuuki, Sora Amamiya, Nao Toyama, Rie Takahashi",
           "lien": "https://eudist.animemusicquiz.com/ot2ajx.webm"
         },
         {
           "type": "Insert Song",
           "numero": 0,
           "nom": "Kanojo Sengen",
-          "artiste": "Nao Touyama",
+          "artiste": "Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/e61vhh.webm"
         },
         {
@@ -23910,7 +24072,7 @@
       "nom": "Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo",
       "id": 37923,
       "mal_id": 62811,
-      "nb_musique": 6,
+      "nb_musique": 7,
       "musique": [
         {
           "type": "Opening",
@@ -23939,6 +24101,13 @@
           "nom": "HAKOBUNE ~100-nin Notte mo Daijoubu~",
           "artiste": "Rentaro Family",
           "lien": "https://eudist.animemusicquiz.com/p0fbvy.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Honki Group no Uta",
+          "artiste": "Tetsuya Shitara",
+          "lien": "https://eudist.animemusicquiz.com/aw8khv.webm"
         },
         {
           "type": "Insert Song",
@@ -24858,7 +25027,7 @@
           "type": "Ending",
           "numero": 2,
           "nom": "Kokoro＊Palette (Gasshou ver.)",
-          "artiste": "Ari Ozawa, Sumire Uesaka, Nao Touyama, Nana Mizuki",
+          "artiste": "Ari Ozawa, Sumire Uesaka, Nao Toyama, Nana Mizuki",
           "lien": "https://eudist.animemusicquiz.com/zhkktq.webm"
         },
         {
@@ -25159,6 +25328,38 @@
           "nom": "Sakasama",
           "artiste": "Polkadot Stingray",
           "lien": "https://eudist.animemusicquiz.com/ln6hj2.webm"
+        }
+      ],
+      "genres": [
+          0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0
+      ]
+    },
+    {
+      "nom": "Koori no Jouheki",
+      "id": 40257,
+      "mal_id": 64534,
+      "nb_musique": 3,
+      "musique": [
+        {
+          "type": "Opening",
+          "numero": 1,
+          "nom": "Escort",
+          "artiste": "THE BEAT GARDEN",
+          "lien": "https://eudist.animemusicquiz.com/z8n3ax.webm"
+        },
+        {
+          "type": "Ending",
+          "numero": 1,
+          "nom": "Hanakage",
+          "artiste": "Superfly",
+          "lien": "https://eudist.animemusicquiz.com/hkior1.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Sakasama",
+          "artiste": "Polkadot Stingray",
+          "lien": "https://eudist.animemusicquiz.com/uriqej.webm"
         }
       ],
       "genres": [
@@ -26065,6 +26266,31 @@
           "nom": "Inochi no Tomoshibi",
           "artiste": "Rimu Miyake",
           "lien": "https://eudist.animemusicquiz.com/m7xq9ey9gl9gmt99.webm"
+        }
+      ],
+      "genres": [
+          0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0
+      ]
+    },
+    {
+      "nom": "Kusuriya no Hitorigoto",
+      "id": 37931,
+      "mal_id": 61987,
+      "nb_musique": 2,
+      "musique": [
+        {
+          "type": "Opening",
+          "numero": 1,
+          "nom": "Kumo o Nuke Kazashimo e Watashi dake",
+          "artiste": "Yorushika",
+          "lien": "https://eudist.animemusicquiz.com/83q3x2.webm"
+        },
+        {
+          "type": "Ending",
+          "numero": 1,
+          "nom": "AIYOU",
+          "artiste": "Eve",
+          "lien": "https://eudist.animemusicquiz.com/z83cow.webm"
         }
       ],
       "genres": [
@@ -27928,28 +28154,42 @@
       "nom": "Magical☆Star Kanon 100%",
       "id": 15378,
       "mal_id": 17725,
-      "nb_musique": 3,
+      "nb_musique": 5,
       "musique": [
         {
           "type": "Opening",
           "numero": 1,
           "nom": "Kanon 100%",
-          "artiste": "Nao Touyama",
+          "artiste": "Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/vutcl1.webm"
         },
         {
           "type": "Ending",
           "numero": 1,
           "nom": "Kimi-iro Love Song",
-          "artiste": "Nao Touyama",
+          "artiste": "Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/4bhrzp.webm"
         },
         {
           "type": "Insert Song",
           "numero": 0,
           "nom": "Happy Crescent",
-          "artiste": "Nao Touyama",
+          "artiste": "Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/ac5n26.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Love Call",
+          "artiste": "Nao Toyama",
+          "lien": "https://eudist.animemusicquiz.com/3topby1ql810sgir.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "LOVE KANON",
+          "artiste": "Nao Toyama",
+          "lien": "https://eudist.animemusicquiz.com/nuzbq074uy6b594y.webm"
         }
       ],
       "genres": [
@@ -28524,14 +28764,14 @@
           "type": "Insert Song",
           "numero": 0,
           "nom": "Kimi no Koakuma Mokushiroku",
-          "artiste": "Nao Touyama",
+          "artiste": "Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/setcj8.webm"
         },
         {
           "type": "Insert Song",
           "numero": 0,
           "nom": "Kimi no Koakuma Mokushiroku",
-          "artiste": "Nao Touyama & Ayumu Murase",
+          "artiste": "Nao Toyama & Ayumu Murase",
           "lien": "https://eudist.animemusicquiz.com/1nq7q4iou4i3sdfp.webm"
         }
       ],
@@ -28584,7 +28824,7 @@
           "type": "Insert Song",
           "numero": 0,
           "nom": "Koi Suru Otome wa Saikyou Muteki",
-          "artiste": "Nao Touyama",
+          "artiste": "Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/dgbi1epdmn6hz3gk.webm"
         },
         {
@@ -29207,7 +29447,7 @@
       "nom": "Mayonaka Heart Tune",
       "id": 35149,
       "mal_id": 61211,
-      "nb_musique": 10,
+      "nb_musique": 14,
       "musique": [
         {
           "type": "Opening",
@@ -29233,9 +29473,30 @@
         {
           "type": "Insert Song",
           "numero": 0,
+          "nom": "Bus ja Tsuki ni Ikenakute",
+          "artiste": "Rikuya Yasuda",
+          "lien": "https://eudist.animemusicquiz.com/e1if39.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Grayscale o Nozomu",
+          "artiste": "Yuki Wakai",
+          "lien": "https://eudist.animemusicquiz.com/52cpar.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
           "nom": "Half & Half",
           "artiste": "Momoko Seto",
           "lien": "https://eudist.animemusicquiz.com/gs2mfndovk10rpey.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Inochi wa Shoudou de Naru",
+          "artiste": "celstial",
+          "lien": "https://eudist.animemusicquiz.com/refech.webm"
         },
         {
           "type": "Insert Song",
@@ -29264,6 +29525,13 @@
           "nom": "Yonagi (Rikka Version)",
           "artiste": "Momoko Seto",
           "lien": "https://eudist.animemusicquiz.com/drw886.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Yonagi (Special Arrange Version)",
+          "artiste": "Momoko Seto & Yuki Wakai",
+          "lien": "https://eudist.animemusicquiz.com/tsdj4e.webm"
         },
         {
           "type": "Insert Song",
@@ -29691,7 +29959,7 @@
           "type": "Ending",
           "numero": 1,
           "nom": "Militarism! M870ver.",
-          "artiste": "Nao Touyama",
+          "artiste": "Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/h0h0gd.webm"
         },
         {
@@ -30523,7 +30791,7 @@
       "nom": "Mushoku Tensei III: Isekai Ittara Honki Dasu",
       "id": 32859,
       "mal_id": 59193,
-      "nb_musique": 6,
+      "nb_musique": 8,
       "musique": [
         {
           "type": "Opening",
@@ -30552,6 +30820,20 @@
           "nom": "Inori, Owareba",
           "artiste": "Mika Nakashima",
           "lien": "https://eudist.animemusicquiz.com/9hol5w.webm"
+        },
+        {
+          "type": "Ending",
+          "numero": 2,
+          "nom": "Ketsui no Uta",
+          "artiste": "Yuiko Ohara",
+          "lien": "https://eudist.animemusicquiz.com/uxdx54fbeha6lrcf.webm"
+        },
+        {
+          "type": "Ending",
+          "numero": 3,
+          "nom": "Ichiru",
+          "artiste": "Yuiko Ohara",
+          "lien": "https://eudist.animemusicquiz.com/5ge1t93wbtsns7qa.webm"
         },
         {
           "type": "Insert Song",
@@ -30770,14 +31052,14 @@
           "type": "Ending",
           "numero": 1,
           "nom": "Aqua Terrarium",
-          "artiste": "Nagi Yanagi",
+          "artiste": "yanaginagi",
           "lien": "https://eudist.animemusicquiz.com/obd7ps.webm"
         },
         {
           "type": "Ending",
           "numero": 2,
           "nom": "Mitsuba no Musubime",
-          "artiste": "Nagi Yanagi",
+          "artiste": "yanaginagi",
           "lien": "https://eudist.animemusicquiz.com/fumc06.webm"
         },
         {
@@ -30791,7 +31073,7 @@
           "type": "Insert Song",
           "numero": 0,
           "nom": "mnemonic",
-          "artiste": "Nagi Yanagi",
+          "artiste": "yanaginagi",
           "lien": "https://eudist.animemusicquiz.com/hqhxvp.webm"
         }
       ],
@@ -32965,7 +33247,7 @@
           "type": "Ending",
           "numero": 1,
           "nom": "Heart Pattern",
-          "artiste": "Nao Touyama",
+          "artiste": "Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/ppfwtd.webm"
         },
         {
@@ -33000,14 +33282,14 @@
           "type": "Ending",
           "numero": 6,
           "nom": "Souzou Diary",
-          "artiste": "Nao Touyama, Kana Hanazawa, Mikako Komatsu, Kana Asumi",
+          "artiste": "Nao Toyama, Kana Hanazawa, Mikako Komatsu, Kana Asumi",
           "lien": "https://eudist.animemusicquiz.com/ow17vx.webm"
         },
         {
           "type": "Ending",
           "numero": 7,
           "nom": "Taisetsu no Tsukurikata",
-          "artiste": "Nao Touyama & Kana Hanazawa",
+          "artiste": "Nao Toyama & Kana Hanazawa",
           "lien": "https://eudist.animemusicquiz.com/0zp9h9.webm"
         }
       ],
@@ -33039,7 +33321,7 @@
           "type": "Ending",
           "numero": 1,
           "nom": "Aimai Hertz",
-          "artiste": "Nao Touyama, Kana Hanazawa, Mikako Komatsu, Kana Asumi",
+          "artiste": "Nao Toyama, Kana Hanazawa, Mikako Komatsu, Kana Asumi",
           "lien": "https://eudist.animemusicquiz.com/c86913.webm"
         },
         {
@@ -33053,7 +33335,7 @@
           "type": "Ending",
           "numero": 3,
           "nom": "Sleep zzz...",
-          "artiste": "Nao Touyama",
+          "artiste": "Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/kdgf20.webm"
         },
         {
@@ -34393,7 +34675,7 @@
       "nom": "Ookami Kodomo no Ame to Yuki",
       "id": 13862,
       "mal_id": 12355,
-      "nb_musique": 1,
+      "nb_musique": 4,
       "musique": [
         {
           "type": "Ending",
@@ -34401,6 +34683,27 @@
           "nom": "Okaa-san no Uta",
           "artiste": "Ann Sally",
           "lien": "https://eudist.animemusicquiz.com/9b8q0l.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Hidamari no Mori Uta",
+          "artiste": "Masakatsu Takagi",
+          "lien": "https://eudist.animemusicquiz.com/013wgi93ey3pcxja.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Nene",
+          "artiste": "Masakatsu Takagi & Mikawo Sato",
+          "lien": "https://eudist.animemusicquiz.com/t3e7xp3yf1pvk9v8.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Oyoste Aina",
+          "artiste": "Masakatsu Takagi",
+          "lien": "https://eudist.animemusicquiz.com/z4c1h213efgtxtdl.webm"
         }
       ],
       "genres": [
@@ -37872,7 +38175,7 @@
       "nom": "Re:Zero kara Hajimeru Isekai Seikatsu",
       "id": 35362,
       "mal_id": 61316,
-      "nb_musique": 3,
+      "nb_musique": 4,
       "musique": [
         {
           "type": "Opening",
@@ -37894,10 +38197,17 @@
           "nom": "Stay Alive ~Regain~",
           "artiste": "Rie Takahashi",
           "lien": "https://eudist.animemusicquiz.com/xnnq9c.webm"
+        },
+        {
+          "type": "Ending",
+          "numero": 3,
+          "nom": "Redo",
+          "artiste": "Konomi Suzuki",
+          "lien": "https://eudist.animemusicquiz.com/3c2jn4.webm"
         }
       ],
       "genres": [
-          1, 1, 0, 1, 0, 1, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0
+          1, 1, 0, 1, 0, 1, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 1
       ]
     },
     {
@@ -37979,7 +38289,7 @@
       "nom": "Reiwa no Dara-san",
       "id": 38122,
       "mal_id": 63082,
-      "nb_musique": 3,
+      "nb_musique": 5,
       "musique": [
         {
           "type": "Opening",
@@ -38001,6 +38311,20 @@
           "nom": "Gan・Baruzee no Theme",
           "artiste": "Masaaki Endoh",
           "lien": "https://eudist.animemusicquiz.com/k1gsho.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Hokora no Denshouka -Annei-",
+          "artiste": "Sennzai",
+          "lien": "https://eudist.animemusicquiz.com/7rvvgds7rym4dhex.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Inga to Shuukyoku",
+          "artiste": "Sennzai",
+          "lien": "https://eudist.animemusicquiz.com/c2rjh8lyimhydrd0.webm"
         }
       ],
       "genres": [
@@ -38785,7 +39109,7 @@
           "type": "Ending",
           "numero": 1,
           "nom": "Shirushibi",
-          "artiste": "Nagi Yanagi",
+          "artiste": "yanaginagi",
           "lien": "https://eudist.animemusicquiz.com/rxmdxf.webm"
         },
         {
@@ -38838,7 +39162,7 @@
           "type": "Opening",
           "numero": 1,
           "nom": "Inochibi",
-          "artiste": "Nagi Yanagi",
+          "artiste": "yanaginagi",
           "lien": "https://eudist.animemusicquiz.com/9s6j3v.webm"
         },
         {
@@ -39446,7 +39770,7 @@
       "nom": "Seihantai na Kimi to Boku",
       "id": 38846,
       "mal_id": 63832,
-      "nb_musique": 2,
+      "nb_musique": 3,
       "musique": [
         {
           "type": "Opening",
@@ -39461,6 +39785,13 @@
           "nom": "Unmei no Kimi",
           "artiste": "Mega Shinnosuke",
           "lien": "https://eudist.animemusicquiz.com/74grha.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Pure [tofubeats Remix]",
+          "artiste": "PAS TASTA feat. Eriko Hashimoto",
+          "lien": "https://eudist.animemusicquiz.com/rd5wyb.webm"
         }
       ],
       "genres": [
@@ -39651,7 +39982,7 @@
           "type": "Ending",
           "numero": 1,
           "nom": "Fukashigi no Karte",
-          "artiste": "Asami Seto, Nao Touyama, Atsumi Tanezaki, Maaya Uchida, Yurika Kubo, Inori Minase",
+          "artiste": "Asami Seto, Nao Toyama, Atsumi Tanezaki, Maaya Uchida, Yurika Kubo, Inori Minase",
           "lien": "https://eudist.animemusicquiz.com/513btr.webm"
         },
         {
@@ -39665,7 +39996,7 @@
           "type": "Ending",
           "numero": 3,
           "nom": "Fukashigi no Karte",
-          "artiste": "Nao Touyama",
+          "artiste": "Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/umbl4s.webm"
         },
         {
@@ -39743,7 +40074,7 @@
           "type": "Ending",
           "numero": 1,
           "nom": "Fukashigi no Karte",
-          "artiste": "Asami Seto, Nao Touyama, Atsumi Tanezaki, Maaya Uchida, Yurika Kubo, Inori Minase",
+          "artiste": "Asami Seto, Nao Toyama, Atsumi Tanezaki, Maaya Uchida, Yurika Kubo, Inori Minase",
           "lien": "https://eudist.animemusicquiz.com/qwz1oc.webm"
         }
       ],
@@ -39877,7 +40208,7 @@
           "type": "Ending",
           "numero": 1,
           "nom": "Fukashigi no Karte movie ver.",
-          "artiste": "Asami Seto, Nao Touyama, Atsumi Tanezaki, Maaya Uchida, Yurika Kubo, Inori Minase",
+          "artiste": "Asami Seto, Nao Toyama, Atsumi Tanezaki, Maaya Uchida, Yurika Kubo, Inori Minase",
           "lien": "https://eudist.animemusicquiz.com/begtqe.webm"
         }
       ],
@@ -41742,7 +42073,7 @@
           "type": "Ending",
           "numero": 1,
           "nom": "SugaRiddle",
-          "artiste": "Nagi Yanagi",
+          "artiste": "yanaginagi",
           "lien": "https://eudist.animemusicquiz.com/yten97.webm"
         },
         {
@@ -41937,14 +42268,14 @@
           "type": "Ending",
           "numero": 1,
           "nom": "Shiritai Kimochi",
-          "artiste": "Shino Shimoji & Nao Touyama",
+          "artiste": "Shino Shimoji & Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/57g4h4.webm"
         },
         {
           "type": "Ending",
           "numero": 2,
           "nom": "Kimi dake ga Hero",
-          "artiste": "Nao Touyama",
+          "artiste": "Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/7oafkk.webm"
         },
         {
@@ -41976,7 +42307,7 @@
           "type": "Ending",
           "numero": 1,
           "nom": "Soba ni Iru yo",
-          "artiste": "Shino Shimoji & Nao Touyama",
+          "artiste": "Shino Shimoji & Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/ci0mq6.webm"
         },
         {
@@ -45167,7 +45498,7 @@
           "type": "Opening",
           "numero": 1,
           "nom": "LEVEL",
-          "artiste": "Nagi Yanagi×THE SIXTH LIE",
+          "artiste": "yanaginagi×THE SIXTH LIE",
           "lien": "https://eudist.animemusicquiz.com/rrbnie.webm"
         },
         {
@@ -45397,6 +45728,31 @@
           "nom": "Reincarnated as a Sword",
           "artiste": "Remi & Miki Masuda",
           "lien": "https://eudist.animemusicquiz.com/tpj298g33sk3lsqz.webm"
+        }
+      ],
+      "genres": [
+          1, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+      ]
+    },
+    {
+      "nom": "Tensei shitara Ken Deshita II",
+      "id": 26756,
+      "mal_id": 53913,
+      "nb_musique": 2,
+      "musique": [
+        {
+          "type": "Opening",
+          "numero": 1,
+          "nom": "DREAM OF BUTTERFLY",
+          "artiste": "FZMZ",
+          "lien": "https://eudist.animemusicquiz.com/hgi92o.webm"
+        },
+        {
+          "type": "Ending",
+          "numero": 1,
+          "nom": "Baribari Buddy",
+          "artiste": "HANABIE.",
+          "lien": "https://eudist.animemusicquiz.com/0bq1hp.webm"
         }
       ],
       "genres": [
@@ -47319,7 +47675,7 @@
           "type": "Insert Song",
           "numero": 0,
           "nom": "MAGUS MODE",
-          "artiste": "Yumi Hara, Aya Uchida, Ayane Sakura, Yoko Hikasa, Ryoka Yuzuki, Rie Murakawa, Nao Touyama",
+          "artiste": "Yumi Hara, Aya Uchida, Ayane Sakura, Yoko Hikasa, Ryoka Yuzuki, Rie Murakawa, Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/ba4bve.webm"
         },
         {
@@ -47338,7 +47694,7 @@
       "nom": "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
       "id": 33178,
       "mal_id": 59741,
-      "nb_musique": 2,
+      "nb_musique": 4,
       "musique": [
         {
           "type": "Opening",
@@ -47348,11 +47704,25 @@
           "lien": "https://eudist.animemusicquiz.com/pjryzf.webm"
         },
         {
+          "type": "Opening",
+          "numero": 2,
+          "nom": "Rewrite the Answer",
+          "artiste": "Tokoyami Towa",
+          "lien": "https://eudist.animemusicquiz.com/1ik0mo.webm"
+        },
+        {
           "type": "Ending",
           "numero": 1,
           "nom": "Lv.1 Shokugyou: Ningen",
           "artiste": "ReoNa",
           "lien": "https://eudist.animemusicquiz.com/ar3yz8.webm"
+        },
+        {
+          "type": "Ending",
+          "numero": 2,
+          "nom": "Contemporary Dance",
+          "artiste": "PompadollS",
+          "lien": "https://eudist.animemusicquiz.com/duu4xl.webm"
         }
       ],
       "genres": [
@@ -47369,56 +47739,56 @@
           "type": "Opening",
           "numero": 1,
           "nom": "Ima Koko",
-          "artiste": "Nao Touyama",
+          "artiste": "Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/t2p7vr.webm"
         },
         {
           "type": "Ending",
           "numero": 1,
           "nom": "Tsuki ga Kirei",
-          "artiste": "Nao Touyama",
+          "artiste": "Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/b0hc4q.webm"
         },
         {
           "type": "Insert Song",
           "numero": 0,
           "nom": "3-gatsu 9-ka",
-          "artiste": "Nao Touyama",
+          "artiste": "Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/ygpwow.webm"
         },
         {
           "type": "Insert Song",
           "numero": 0,
           "nom": "Fragile",
-          "artiste": "Nao Touyama",
+          "artiste": "Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/a8fw7s.webm"
         },
         {
           "type": "Insert Song",
           "numero": 0,
           "nom": "Hatsukoi",
-          "artiste": "Nao Touyama",
+          "artiste": "Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/9yexa3.webm"
         },
         {
           "type": "Insert Song",
           "numero": 0,
           "nom": "Mirai e",
-          "artiste": "Nao Touyama",
+          "artiste": "Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/md5ks7.webm"
         },
         {
           "type": "Insert Song",
           "numero": 0,
           "nom": "Natsumatsuri",
-          "artiste": "Nao Touyama",
+          "artiste": "Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/f3cmf9.webm"
         },
         {
           "type": "Insert Song",
           "numero": 0,
           "nom": "Yasashii Kimochi",
-          "artiste": "Nao Touyama",
+          "artiste": "Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/fuurw0.webm"
         }
       ],
@@ -49534,35 +49904,35 @@
           "type": "Opening",
           "numero": 1,
           "nom": "Yukitoki",
-          "artiste": "Nagi Yanagi",
+          "artiste": "yanaginagi",
           "lien": "https://eudist.animemusicquiz.com/hwlhc4.webm"
         },
         {
           "type": "Ending",
           "numero": 1,
           "nom": "Hello Alone",
-          "artiste": "Saori Hayami & Nao Touyama",
+          "artiste": "Saori Hayami & Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/iu1xoc.webm"
         },
         {
           "type": "Ending",
           "numero": 2,
           "nom": "Hello Alone -Yui Ballade-",
-          "artiste": "Nao Touyama",
+          "artiste": "Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/8p0ugu.webm"
         },
         {
           "type": "Ending",
           "numero": 3,
           "nom": "Hello Alone -Band arrange-",
-          "artiste": "Saori Hayami & Nao Touyama",
+          "artiste": "Saori Hayami & Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/6f13pd.webm"
         },
         {
           "type": "Insert Song",
           "numero": 0,
           "nom": "Bitter Bitter Sweet",
-          "artiste": "Saori Hayami & Nao Touyama",
+          "artiste": "Saori Hayami & Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/oiu2hn.webm"
         }
       ],
@@ -49580,21 +49950,21 @@
           "type": "Opening",
           "numero": 1,
           "nom": "Megumi no Ame",
-          "artiste": "Nagi Yanagi",
+          "artiste": "yanaginagi",
           "lien": "https://eudist.animemusicquiz.com/zzesvj.webm"
         },
         {
           "type": "Ending",
           "numero": 1,
           "nom": "Diamond no Jundo",
-          "artiste": "Saori Hayami & Nao Touyama",
+          "artiste": "Saori Hayami & Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/2gxey4.webm"
         },
         {
           "type": "Ending",
           "numero": 2,
           "nom": "Diamond no Jundo ~Yui Ballade~",
-          "artiste": "Nao Touyama",
+          "artiste": "Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/fms1du.webm"
         },
         {
@@ -49608,14 +49978,14 @@
           "type": "Ending",
           "numero": 4,
           "nom": "Yukitoki",
-          "artiste": "Nagi Yanagi",
+          "artiste": "yanaginagi",
           "lien": "https://eudist.animemusicquiz.com/r4f944.webm"
         },
         {
           "type": "Insert Song",
           "numero": 0,
           "nom": "Bitter Bitter Sweet",
-          "artiste": "Saori Hayami & Nao Touyama",
+          "artiste": "Saori Hayami & Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/o30ddi.webm"
         }
       ],
@@ -49633,14 +50003,14 @@
           "type": "Opening",
           "numero": 1,
           "nom": "Harumodoki",
-          "artiste": "Nagi Yanagi",
+          "artiste": "yanaginagi",
           "lien": "https://eudist.animemusicquiz.com/c35rzu.webm"
         },
         {
           "type": "Ending",
           "numero": 1,
           "nom": "Everyday World",
-          "artiste": "Saori Hayami & Nao Touyama",
+          "artiste": "Saori Hayami & Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/qrzm8i.webm"
         },
         {
@@ -49654,28 +50024,28 @@
           "type": "Ending",
           "numero": 3,
           "nom": "Everyday World -Ballade Arrange-Yui Solo Ver.",
-          "artiste": "Nao Touyama",
+          "artiste": "Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/6lca9i.webm"
         },
         {
           "type": "Insert Song",
           "numero": 0,
           "nom": "Bitter Bitter Sweet",
-          "artiste": "Saori Hayami & Nao Touyama",
+          "artiste": "Saori Hayami & Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/8vyz5n.webm"
         },
         {
           "type": "Insert Song",
           "numero": 0,
           "nom": "Hello Alone -Yui Ballade-",
-          "artiste": "Nao Touyama",
+          "artiste": "Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/6vev7j.webm"
         },
         {
           "type": "Insert Song",
           "numero": 0,
           "nom": "Yukitoki",
-          "artiste": "Nagi Yanagi",
+          "artiste": "yanaginagi",
           "lien": "https://eudist.animemusicquiz.com/ax756s.webm"
         }
       ],
@@ -49926,6 +50296,31 @@
           "nom": "Migi Hidari",
           "artiste": "Yuka Nagase",
           "lien": "https://eudist.animemusicquiz.com/bkepjo9ka7jbddnp.webm"
+        }
+      ],
+      "genres": [
+          1, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+      ]
+    },
+    {
+      "nom": "Yasei no Last Boss ga Arawareta!",
+      "id": 38154,
+      "mal_id": 63140,
+      "nb_musique": 2,
+      "musique": [
+        {
+          "type": "Opening",
+          "numero": 1,
+          "nom": "Melodic Impact",
+          "artiste": "Suspended 4th",
+          "lien": "https://eudist.animemusicquiz.com/cscqy8.webm"
+        },
+        {
+          "type": "Ending",
+          "numero": 1,
+          "nom": "Yurete Skirt",
+          "artiste": "Chakura",
+          "lien": "https://eudist.animemusicquiz.com/bjwi9q.webm"
         }
       ],
       "genres": [
@@ -50205,7 +50600,7 @@
       "nom": "Youjo Senki II",
       "id": 24470,
       "mal_id": 49233,
-      "nb_musique": 2,
+      "nb_musique": 6,
       "musique": [
         {
           "type": "Opening",
@@ -50220,6 +50615,34 @@
           "nom": "Weiter! Weiter!",
           "artiste": "Aoi Yuki",
           "lien": "https://eudist.animemusicquiz.com/h1t8k3.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "A Love Once Lost",
+          "artiste": "Mai Nishida",
+          "lien": "https://eudist.animemusicquiz.com/f0gzh5dojxe90axw.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Deceived",
+          "artiste": "Sho Amano, Yuma Miki, Paolo Andrea Di Pietro, Mai Nishida, Miki Masuda, Saya",
+          "lien": "https://eudist.animemusicquiz.com/tna1y63bbae9z6zu.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Tanya vs Mary",
+          "artiste": "Sho Amano, Yuma Miki, Paolo Andrea Di Pietro, Mai Nishida, Miki Masuda, Saya",
+          "lien": "https://eudist.animemusicquiz.com/5u02d6n7fsah0os1.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Youjo Senki -Saga of Tanya the Evil-",
+          "artiste": "Remi, Miki Masuda, Makai Kinoshita, Sho Amano, Tetsuya Murabayashi, Hiroaki Otsuka",
+          "lien": "https://eudist.animemusicquiz.com/qx1atgk7vm0yfmph.webm"
         }
       ],
       "genres": [
@@ -50653,14 +51076,14 @@
           "type": "Ending",
           "numero": 1,
           "nom": "Growing",
-          "artiste": "Nao Touyama",
+          "artiste": "Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/yzdd3x.webm"
         },
         {
           "type": "Ending",
           "numero": 2,
           "nom": "de messiah",
-          "artiste": "Nao Touyama",
+          "artiste": "Nao Toyama",
           "lien": "https://eudist.animemusicquiz.com/5jx6f2.webm"
         }
       ],

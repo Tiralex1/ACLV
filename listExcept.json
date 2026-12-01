@@ -121,6 +121,38 @@
             ]
         },
         {
+            "songName": "Gamushara",
+            "artist": "Miyuna",
+            "types": [
+                "opening 5",
+                "insert song"
+            ]
+        },
+        {
+            "songName": "Rakugaki Page",
+            "artist": "Kankaku Piero",
+            "types": [
+                "opening 6",
+                "insert song"
+            ]
+        },
+        {
+            "songName": "Stories",
+            "artist": "Snow Man",
+            "types": [
+                "opening 11",
+                "insert song"
+            ]
+        },
+        {
+            "songName": "Eien ni Hikare (Everlasting Shine)",
+            "artist": "TOMORROW X TOGETHER",
+            "types": [
+                "opening 12",
+                "insert song"
+            ]
+        },
+        {
             "songName": "Grandeur",
             "artist": "Snow Man",
             "types": [
@@ -506,6 +538,38 @@
             ]
         },
         {
+            "songName": "Kizuna no Yukue feat. Ayumi Takahara",
+            "artist": "Ayana Taketatsu",
+            "types": [
+                "ending 7",
+                "ending 8"
+            ]
+        },
+        {
+            "songName": "With...you...",
+            "artist": "Saori Hayami",
+            "types": [
+                "ending 8",
+                "ending 9"
+            ]
+        },
+        {
+            "songName": "Kizuna no Yukue",
+            "artist": "Jupiter no Shimai",
+            "types": [
+                "ending 9",
+                "ending 10"
+            ]
+        },
+        {
+            "songName": "Hajimete Koi o Shita Kioku",
+            "artist": "2B PENCILS & Nao Toyama",
+            "types": [
+                "ending 10",
+                "ending 11"
+            ]
+        },
+        {
             "songName": "Kanon 100%",
             "artist": "Nao Toyama",
             "types": [
@@ -852,7 +916,7 @@
         },
         {
             "songName": "unravel",
-            "artist": "TK from Ling Tosite Sigure",
+            "artist": "TK from Ling tosite sigure",
             "types": [
                 "opening 1",
                 "insert song"

@@ -1,6 +1,6 @@
 {
-  "nb_anime": 1183,
-  "nb_musique": 5515,
+  "nb_anime": 1188,
+  "nb_musique": 5564,
   "anime": [
     {
       "nom": "\"Omae Gotoki ga Maou ni Kateru to Omou na\" to Yuusha Party o Tsuihou Sareta node, Outo de Kimama ni Kurashitai",
@@ -1648,7 +1648,7 @@
           "type": "Insert Song",
           "numero": 0,
           "nom": "Aogeba Toutoshi",
-          "artiste": "Hiroshi Kamiya, Ryouhei Kimura, Megumi Ogata, Harumi Sakurai, Kana Hanazawa",
+          "artiste": "Hiroshi Kamiya, Ryohei Kimura, Megumi Ogata, Harumi Sakurai, Kana Hanazawa",
           "lien": "https://eudist.animemusicquiz.com/zxqiol.webm"
         },
         {
@@ -2105,14 +2105,14 @@
           "numero": 1,
           "nom": "Anata no Hana no Iro",
           "artiste": "aiko",
-          "lien": "https://eudist.animemusicquiz.com/xt1a7f.webm"
+          "lien": "https://eudist.animemusicquiz.com/7cm05s.webm"
         },
         {
           "type": "Ending",
           "numero": 1,
           "nom": "blue in",
           "artiste": "Elsewhere Kikou",
-          "lien": "https://eudist.animemusicquiz.com/xqul0m.webm"
+          "lien": "https://eudist.animemusicquiz.com/3mufss.webm"
         }
       ],
       "genres": [
@@ -3806,7 +3806,7 @@
       "nom": "Black Clover",
       "id": 36880,
       "mal_id": 61967,
-      "nb_musique": 4,
+      "nb_musique": 8,
       "musique": [
         {
           "type": "Opening",
@@ -3832,9 +3832,37 @@
         {
           "type": "Insert Song",
           "numero": 0,
+          "nom": "Eien ni Hikare (Everlasting Shine)",
+          "artiste": "TOMORROW X TOGETHER",
+          "lien": "https://eudist.animemusicquiz.com/gtq2zk.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Gamushara",
+          "artiste": "Miyuna",
+          "lien": "https://eudist.animemusicquiz.com/ijvne2.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
           "nom": "Grandeur",
           "artiste": "Snow Man",
           "lien": "https://eudist.animemusicquiz.com/y8qtwx.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Rakugaki Page",
+          "artiste": "Kankaku Piero",
+          "lien": "https://eudist.animemusicquiz.com/w3qx1t.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Stories",
+          "artiste": "Snow Man",
+          "lien": "https://eudist.animemusicquiz.com/0lyce2.webm"
         }
       ],
       "genres": [
@@ -3845,7 +3873,7 @@
       "nom": "Black Torch",
       "id": 35029,
       "mal_id": 61169,
-      "nb_musique": 2,
+      "nb_musique": 6,
       "musique": [
         {
           "type": "Opening",
@@ -3860,6 +3888,34 @@
           "nom": "Groooovy",
           "artiste": "I Don't Like Mondays.",
           "lien": "https://eudist.animemusicquiz.com/tfq1de.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "BLACK TORCH",
+          "artiste": "Yutaka Yamada feat. Bobby John",
+          "lien": "https://eudist.animemusicquiz.com/ppukb3.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Hvarf",
+          "artiste": "Yutaka Yamada feat. Ashley Cho",
+          "lien": "https://eudist.animemusicquiz.com/c0sfi4.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "I bhFolach",
+          "artiste": "Yutaka Yamada feat. Tony B.",
+          "lien": "https://eudist.animemusicquiz.com/ad2fhr.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Schrödinger",
+          "artiste": "Yutaka Yamada feat. Jua",
+          "lien": "https://eudist.animemusicquiz.com/ihc9fg.webm"
         }
       ],
       "genres": [
@@ -4867,7 +4923,7 @@
           "type": "Opening",
           "numero": 1,
           "nom": "Ta ga Tame",
-          "artiste": "TK from Ling Tosite Sigure",
+          "artiste": "TK from Ling tosite sigure",
           "lien": "https://eudist.animemusicquiz.com/51upgw.webm"
         },
         {
@@ -6128,7 +6184,7 @@
           "type": "Ending",
           "numero": 8,
           "nom": "first death",
-          "artiste": "TK from Ling Tosite Sigure",
+          "artiste": "TK from Ling tosite sigure",
           "lien": "https://eudist.animemusicquiz.com/pz9aq0.webm"
         },
         {
@@ -6231,7 +6287,7 @@
           "numero": 0,
           "nom": "Hatsunetsu Days",
           "artiste": "How-Low-Hello",
-          "lien": "https://eudist.animemusicquiz.com/cq0w25.webm"
+          "lien": "https://eudist.animemusicquiz.com/75ixll.webm"
         },
         {
           "type": "Insert Song",
@@ -6769,7 +6825,7 @@
           "type": "Insert Song",
           "numero": 0,
           "nom": "Dango Daikazoku",
-          "artiste": "Yuuichi Nakamura & Chata",
+          "artiste": "Yuuichi Nakamura & Chata => Yuichi Nakamura & Chata",
           "lien": "https://eudist.animemusicquiz.com/vvjhvt.webm"
         },
         {
@@ -6975,7 +7031,7 @@
           "type": "Ending",
           "numero": 1,
           "nom": "will-ill",
-          "artiste": "TK from Ling Tosite Sigure",
+          "artiste": "TK from Ling tosite sigure",
           "lien": "https://eudist.animemusicquiz.com/egj275.webm"
         },
         {
@@ -7522,6 +7578,108 @@
       ],
       "genres": [
           1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0
+      ]
+    },
+    {
+      "nom": "Cyberpunk: Edgerunners 2",
+      "id": 36864,
+      "mal_id": 61990,
+      "nb_musique": 13,
+      "musique": [
+        {
+          "type": "Opening",
+          "numero": 1,
+          "nom": "10:15 SATURDAY NIGHT (REMASTERED 2020)",
+          "artiste": "THE CURE",
+          "lien": "https://eudist.animemusicquiz.com/m6cqx6.webm"
+        },
+        {
+          "type": "Ending",
+          "numero": 1,
+          "nom": "WATSON",
+          "artiste": "PETITE MELLER FEAT. OSLO GREEN",
+          "lien": "https://eudist.animemusicquiz.com/zive52.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "A RUSTY DREAM",
+          "artiste": "DOUDOU",
+          "lien": "https://eudist.animemusicquiz.com/tgyx3f.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "BOYA",
+          "artiste": "BIJI",
+          "lien": "https://eudist.animemusicquiz.com/9p6yid.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "DAJ MI JESZCZE JEDNĄ SZANSĘ",
+          "artiste": "PIERNIKOWSKI",
+          "lien": "https://eudist.animemusicquiz.com/y8kvky.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "HARDEST TO BE",
+          "artiste": "SORA LION",
+          "lien": "https://eudist.animemusicquiz.com/9cfti3.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "HIGH FOREVER",
+          "artiste": "PETITE MELLER",
+          "lien": "https://eudist.animemusicquiz.com/4z81lt.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "IN LOVE WITH MYSELF",
+          "artiste": "KALMAN CHODAKIEWITZ, PETITE MELLER & ELI SHIFFMAN",
+          "lien": "https://eudist.animemusicquiz.com/b1use1.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "PIERWSZY RAZ NAPRAWDĘ",
+          "artiste": "OLO Y",
+          "lien": "https://eudist.animemusicquiz.com/nw0p3q.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "SERCE",
+          "artiste": "CMAZ",
+          "lien": "https://eudist.animemusicquiz.com/n9rw7p.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "WHEN IT'S WAR",
+          "artiste": "DEADLY HUNTA & MARO MUSIC",
+          "lien": "https://eudist.animemusicquiz.com/oklbua.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "WORTH IT",
+          "artiste": "CORBIN",
+          "lien": "https://eudist.animemusicquiz.com/o0x9ey.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "YOU CAN'T RUN FROM ME",
+          "artiste": "RICO NASTY",
+          "lien": "https://eudist.animemusicquiz.com/zpugj3.webm"
+        }
+      ],
+      "genres": [
+          1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0
       ]
     },
     {
@@ -9881,21 +10039,21 @@
           "numero": 1,
           "nom": "Skins",
           "artiste": "ASIAN KUNG-FU GENERATION",
-          "lien": "https://eudist.animemusicquiz.com/skv28s.webm"
+          "lien": "https://eudist.animemusicquiz.com/0qtw8l.webm"
         },
         {
           "type": "Ending",
           "numero": 1,
           "nom": "ROCKET",
           "artiste": "BURNOUT SYNDROMES",
-          "lien": "https://eudist.animemusicquiz.com/5lwbos.webm"
+          "lien": "https://eudist.animemusicquiz.com/yshil4.webm"
         },
         {
           "type": "Ending",
           "numero": 2,
           "nom": "Good Morning World!",
           "artiste": "BURNOUT SYNDROMES",
-          "lien": "https://eudist.animemusicquiz.com/h44ldz.webm"
+          "lien": "https://eudist.animemusicquiz.com/8vcymn.webm"
         },
         {
           "type": "Insert Song",
@@ -12386,6 +12544,108 @@
       ]
     },
     {
+      "nom": "Gachiakuta",
+      "id": 32808,
+      "mal_id": 59062,
+      "nb_musique": 13,
+      "musique": [
+        {
+          "type": "Opening",
+          "numero": 1,
+          "nom": "HUGs",
+          "artiste": "Paledusk",
+          "lien": "https://eudist.animemusicquiz.com/5cnqfp76w59uran4.webm"
+        },
+        {
+          "type": "Opening",
+          "numero": 2,
+          "nom": "LET'S JUST CRASH",
+          "artiste": "Mori Calliope",
+          "lien": "https://eudist.animemusicquiz.com/7xm937lod2pkdumc.webm"
+        },
+        {
+          "type": "Ending",
+          "numero": 1,
+          "nom": "Tomoshibi",
+          "artiste": "DUSTCELL",
+          "lien": "https://eudist.animemusicquiz.com/n6m1t21ustvpes7h.webm"
+        },
+        {
+          "type": "Ending",
+          "numero": 2,
+          "nom": "Ban",
+          "artiste": "karanoah",
+          "lien": "https://eudist.animemusicquiz.com/9f2jlq27z5mk0sxo.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Burn your paradise",
+          "artiste": "Taku Iwasaki feat. Shinya Ogura",
+          "lien": "https://eudist.animemusicquiz.com/hn5njziui52n61u0.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Fiery",
+          "artiste": "Taku Iwasaki feat. Lotus Juice",
+          "lien": "https://eudist.animemusicquiz.com/scqnho5fq4wp39vh.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Momentum in My Veins",
+          "artiste": "Taku Iwasaki feat. Lotus Juice",
+          "lien": "https://eudist.animemusicquiz.com/jg07xsw1fdyz5neq.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Rivals and Equals",
+          "artiste": "Mori Calliope",
+          "lien": "https://eudist.animemusicquiz.com/ls8k6tmsxsflyqtn.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Scissor Redemption",
+          "artiste": "Taku Iwasaki feat. Namichie",
+          "lien": "https://eudist.animemusicquiz.com/u8t4md25bpkhfwvw.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "SUPER NATURAL HIGH",
+          "artiste": "Paledusk feat. tubaki",
+          "lien": "https://eudist.animemusicquiz.com/rhv93xx8hw2q5x1y.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "The Rule",
+          "artiste": "Taku Iwasaki feat. IGOR",
+          "lien": "https://eudist.animemusicquiz.com/nuabepeyb4vsl0rh.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Unravel Me",
+          "artiste": "Taku Iwasaki feat. Juno",
+          "lien": "https://eudist.animemusicquiz.com/yg5g9j75143hslth.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "You'll Get Burned",
+          "artiste": "Taku Iwasaki feat. Diyana Vasileva",
+          "lien": "https://eudist.animemusicquiz.com/olje1rbl7kzqudm9.webm"
+        }
+      ],
+      "genres": [
+          1, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+      ]
+    },
+    {
       "nom": "Gaikotsu Kishi-sama, Tadaima Isekai e Odekakechuu",
       "id": 24313,
       "mal_id": 48760,
@@ -12466,7 +12726,7 @@
           "type": "Opening",
           "numero": 1,
           "nom": "HIGHSCHOOL OF THE DEAD",
-          "artiste": "Kishida Kyoudan &THE Akeboshi Rockets",
+          "artiste": "KISIDA KYODAN & THE AKEBOSI ROCKETS",
           "lien": "https://eudist.animemusicquiz.com/63q21z.webm"
         },
         {
@@ -12735,7 +12995,7 @@
           "type": "Opening",
           "numero": 1,
           "nom": "GATE~Sore wa Akatsuki no You ni~",
-          "artiste": "Kishida Kyoudan &THE Akeboshi Rockets",
+          "artiste": "KISIDA KYODAN & THE AKEBOSI ROCKETS",
           "lien": "https://eudist.animemusicquiz.com/0uknlu.webm"
         },
         {
@@ -12767,7 +13027,7 @@
           "type": "Opening",
           "numero": 1,
           "nom": "GATE II~Sekai o Koete~",
-          "artiste": "Kishida Kyoudan &THE Akeboshi Rockets",
+          "artiste": "KISIDA KYODAN & THE AKEBOSI ROCKETS",
           "lien": "https://eudist.animemusicquiz.com/ip2efc.webm"
         },
         {
@@ -13243,6 +13503,31 @@
       ],
       "genres": [
           1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0
+      ]
+    },
+    {
+      "nom": "Gekijouban Hibike! Euphonium: Chikai no Finale",
+      "id": 21102,
+      "mal_id": 35678,
+      "nb_musique": 2,
+      "musique": [
+        {
+          "type": "Opening",
+          "numero": 1,
+          "nom": "Kore ga Watashi no Ikiru Michi",
+          "artiste": "Freshman Wind Orchestra",
+          "lien": "https://eudist.animemusicquiz.com/889ij8.webm"
+        },
+        {
+          "type": "Ending",
+          "numero": 1,
+          "nom": "Blast!",
+          "artiste": "TRUE",
+          "lien": "https://eudist.animemusicquiz.com/uj7dd4.webm"
+        }
+      ],
+      "genres": [
+          0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0
       ]
     },
     {
@@ -15378,6 +15663,31 @@
       ]
     },
     {
+      "nom": "Grand Blue Season 3",
+      "id": 37864,
+      "mal_id": 62542,
+      "nb_musique": 2,
+      "musique": [
+        {
+          "type": "Opening",
+          "numero": 1,
+          "nom": "Natsuko",
+          "artiste": "FUNKY MONKEY BΛBY'S",
+          "lien": "https://eudist.animemusicquiz.com/wqb2ap.webm"
+        },
+        {
+          "type": "Ending",
+          "numero": 1,
+          "nom": "Hadaka no Mermaid",
+          "artiste": "MAMESHiBA NO TAiGUN",
+          "lien": "https://eudist.animemusicquiz.com/pmr0hs.webm"
+        }
+      ],
+      "genres": [
+          0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0
+      ]
+    },
+    {
       "nom": "Great Teacher Onizuka",
       "id": 153,
       "mal_id": 245,
@@ -15422,7 +15732,7 @@
           "type": "Insert Song",
           "numero": 0,
           "nom": "Asadoya Yunta",
-          "artiste": "Nēnēs",
+          "artiste": "Nēnēs feat. Tetsuhiro Daiku",
           "lien": "https://eudist.animemusicquiz.com/z5pz0p.webm"
         },
         {
@@ -15976,7 +16286,7 @@
           "type": "Opening",
           "numero": 3,
           "nom": "Golden Time Lover",
-          "artiste": "Sukima Switch",
+          "artiste": "SUKIMASWITCH",
           "lien": "https://eudist.animemusicquiz.com/omqfay.webm"
         },
         {
@@ -16198,7 +16508,7 @@
           "type": "Opening",
           "numero": 2,
           "nom": "Ah Yeah!!",
-          "artiste": "Sukima Switch",
+          "artiste": "SUKIMASWITCH",
           "lien": "https://eudist.animemusicquiz.com/o8puqg.webm"
         },
         {
@@ -17332,14 +17642,14 @@
           "numero": 1,
           "nom": "BEAUTIFUL",
           "artiste": "Mayu Maeshima",
-          "lien": "https://eudist.animemusicquiz.com/42alvh.webm"
+          "lien": "https://eudist.animemusicquiz.com/2cin7q.webm"
         },
         {
           "type": "Ending",
           "numero": 1,
           "nom": "Shirubeki Koto",
           "artiste": "sajou no hana",
-          "lien": "https://eudist.animemusicquiz.com/kjsjpm.webm"
+          "lien": "https://eudist.animemusicquiz.com/jzbsq3.webm"
         }
       ],
       "genres": [
@@ -21667,7 +21977,7 @@
       "nom": "Kami nomi zo Shiru Sekai: Megami-hen",
       "id": 15334,
       "mal_id": 16706,
-      "nb_musique": 18,
+      "nb_musique": 22,
       "musique": [
         {
           "type": "Opening",
@@ -21727,6 +22037,13 @@
         },
         {
           "type": "Ending",
+          "numero": 7,
+          "nom": "Kizuna no Yukue feat. Ayumi Takahara",
+          "artiste": "Ayana Taketatsu",
+          "lien": "https://eudist.animemusicquiz.com/euyk91.webm"
+        },
+        {
+          "type": "Ending",
           "numero": 8,
           "nom": "Kizuna no Yukue feat. Ayumi Takahara",
           "artiste": "Ayana Taketatsu",
@@ -21734,10 +22051,31 @@
         },
         {
           "type": "Ending",
+          "numero": 8,
+          "nom": "With...you...",
+          "artiste": "Saori Hayami",
+          "lien": "https://eudist.animemusicquiz.com/slmlzs.webm"
+        },
+        {
+          "type": "Ending",
+          "numero": 9,
+          "nom": "Kizuna no Yukue",
+          "artiste": "Jupiter no Shimai",
+          "lien": "https://eudist.animemusicquiz.com/w47v5x.webm"
+        },
+        {
+          "type": "Ending",
           "numero": 9,
           "nom": "With...you...",
           "artiste": "Saori Hayami",
           "lien": "https://eudist.animemusicquiz.com/slmlzs.webm"
+        },
+        {
+          "type": "Ending",
+          "numero": 10,
+          "nom": "Hajimete Koi o Shita Kioku",
+          "artiste": "2B PENCILS & Nao Toyama",
+          "lien": "https://eudist.animemusicquiz.com/l2uljl.webm"
         },
         {
           "type": "Ending",
@@ -25310,7 +25648,7 @@
       "nom": "Koori no Jouheki",
       "id": 40257,
       "mal_id": 64534,
-      "nb_musique": 3,
+      "nb_musique": 5,
       "musique": [
         {
           "type": "Opening",
@@ -25325,6 +25663,20 @@
           "nom": "Hanakage",
           "artiste": "Superfly",
           "lien": "https://eudist.animemusicquiz.com/hkior1.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Go Girls",
+          "artiste": "ORKAS",
+          "lien": "https://eudist.animemusicquiz.com/7orlsm.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Honey, You're My Sweetie",
+          "artiste": "O P Baron (feat. The Hazelnuts)",
+          "lien": "https://eudist.animemusicquiz.com/t0f4iu.webm"
         },
         {
           "type": "Insert Song",
@@ -25417,7 +25769,7 @@
       "nom": "Koukaku Kidoutai: The Ghost in the Shell",
       "id": 32762,
       "mal_id": 58929,
-      "nb_musique": 3,
+      "nb_musique": 5,
       "musique": [
         {
           "type": "Opening",
@@ -25439,6 +25791,20 @@
           "nom": "She is a bit too Clever",
           "artiste": "Astha Zylah",
           "lien": "https://eudist.animemusicquiz.com/ikgzt1.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Heavenly Suite Op.2 - Reflections",
+          "artiste": "MANDI",
+          "lien": "https://eudist.animemusicquiz.com/txzmq093kqufkf8p.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Heavenly Suite Op.5 - Requiem",
+          "artiste": "Jessica Gelinas & MANDI",
+          "lien": "https://eudist.animemusicquiz.com/jff22a30v67ygr6n.webm"
         }
       ],
       "genres": [
@@ -29199,7 +29565,7 @@
       "nom": "Marriagetoxin",
       "id": 37882,
       "mal_id": 62601,
-      "nb_musique": 2,
+      "nb_musique": 3,
       "musique": [
         {
           "type": "Opening",
@@ -29214,6 +29580,13 @@
           "nom": "Shake na Baby",
           "artiste": "AKASAKI",
           "lien": "https://eudist.animemusicquiz.com/w6xvws.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "TOXIC BLOOD DISSOCIATION ~ Main",
+          "artiste": "yuma yamaguchi (feat. Julia Shortreed)",
+          "lien": "https://eudist.animemusicquiz.com/8n608i1bngqexch2.webm"
         }
       ],
       "genres": [
@@ -29416,10 +29789,42 @@
       ]
     },
     {
+      "nom": "Mattaku Saikin no Tantei to Kitara",
+      "id": 33370,
+      "mal_id": 59632,
+      "nb_musique": 3,
+      "musique": [
+        {
+          "type": "Opening",
+          "numero": 1,
+          "nom": "Suffer",
+          "artiste": "Taiiku Okazaki",
+          "lien": "https://eudist.animemusicquiz.com/hduy2bvbjhk0mjla.webm"
+        },
+        {
+          "type": "Ending",
+          "numero": 1,
+          "nom": "GORI☆GORI Feez e-Girl!!",
+          "artiste": "Kana Hanazawa VS Tomokazu Sugita",
+          "lien": "https://eudist.animemusicquiz.com/l5nqetpdygk6zede.webm"
+        },
+        {
+          "type": "Ending",
+          "numero": 2,
+          "nom": "Kaere Surriento e",
+          "artiste": "Kana Hanazawa",
+          "lien": "https://eudist.animemusicquiz.com/09dh2yv656z0s3um.webm"
+        }
+      ],
+      "genres": [
+          0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0
+      ]
+    },
+    {
       "nom": "Mayonaka Heart Tune",
       "id": 35149,
       "mal_id": 61211,
-      "nb_musique": 14,
+      "nb_musique": 13,
       "musique": [
         {
           "type": "Opening",
@@ -29497,13 +29902,6 @@
           "nom": "Yonagi (Rikka Version)",
           "artiste": "Momoko Seto",
           "lien": "https://eudist.animemusicquiz.com/drw886.webm"
-        },
-        {
-          "type": "Insert Song",
-          "numero": 0,
-          "nom": "Yonagi (Special Arrange Version)",
-          "artiste": "Momoko Seto & Yuki Wakai",
-          "lien": "https://eudist.animemusicquiz.com/un8hl9.webm"
         },
         {
           "type": "Insert Song",
@@ -31804,7 +32202,7 @@
           "type": "Opening",
           "numero": 18,
           "nom": "LINE",
-          "artiste": "Sukima Switch",
+          "artiste": "SUKIMASWITCH",
           "lien": "https://eudist.animemusicquiz.com/u1wg1h.webm"
         },
         {
@@ -32457,7 +32855,7 @@
           "type": "Opening",
           "numero": 1,
           "nom": "Tenkyou no Alderamin",
-          "artiste": "Kishida Kyoudan &THE Akeboshi Rockets",
+          "artiste": "KISIDA KYODAN & THE AKEBOSI ROCKETS",
           "lien": "https://eudist.animemusicquiz.com/y9o0y9.webm"
         },
         {
@@ -34074,7 +34472,7 @@
           "type": "Ending",
           "numero": 14,
           "nom": "DREAMSHIP",
-          "artiste": "Ikuta☆Aiko",
+          "artiste": "Aiko☆Ikuta",
           "lien": "https://eudist.animemusicquiz.com/06y0r1.webm"
         },
         {
@@ -34915,7 +35313,7 @@
           "type": "Ending",
           "numero": 1,
           "nom": "UN-APEX",
-          "artiste": "TK from Ling Tosite Sigure",
+          "artiste": "TK from Ling tosite sigure",
           "lien": "https://eudist.animemusicquiz.com/0v56kt.webm"
         },
         {
@@ -45677,7 +46075,7 @@
           "type": "Opening",
           "numero": 1,
           "nom": "Tensei shitara Ken Deshita",
-          "artiste": "Kishida Kyoudan &THE Akeboshi Rockets",
+          "artiste": "KISIDA KYODAN & THE AKEBOSI ROCKETS",
           "lien": "https://eudist.animemusicquiz.com/ubn03r.webm"
         },
         {
@@ -46707,7 +47105,7 @@
           "type": "Opening",
           "numero": 1,
           "nom": "unravel",
-          "artiste": "TK from Ling Tosite Sigure",
+          "artiste": "TK from Ling tosite sigure",
           "lien": "https://eudist.animemusicquiz.com/zzkjlg.webm"
         },
         {
@@ -46774,7 +47172,7 @@
           "type": "Insert Song",
           "numero": 0,
           "nom": "unravel (Acoustic Version)",
-          "artiste": "TK from Ling Tosite Sigure",
+          "artiste": "TK from Ling tosite sigure",
           "lien": "https://eudist.animemusicquiz.com/ktrg83.webm"
         },
         {
@@ -46834,7 +47232,7 @@
           "type": "Insert Song",
           "numero": 0,
           "nom": "unravel",
-          "artiste": "TK from Ling Tosite Sigure",
+          "artiste": "TK from Ling tosite sigure",
           "lien": "https://eudist.animemusicquiz.com/g3vzbc.webm"
         }
       ],
@@ -46852,7 +47250,7 @@
           "type": "Opening",
           "numero": 1,
           "nom": "katharsis",
-          "artiste": "TK from Ling Tosite Sigure",
+          "artiste": "TK from Ling tosite sigure",
           "lien": "https://eudist.animemusicquiz.com/g2ldjm.webm"
         },
         {
@@ -47177,28 +47575,28 @@
           "numero": 1,
           "nom": "Kaze no Anthem",
           "artiste": "Eve feat. suis from Yorushika",
-          "lien": "https://eudist.animemusicquiz.com/0pjw0o.webm"
+          "lien": "https://eudist.animemusicquiz.com/txoyny.webm"
         },
         {
           "type": "Ending",
           "numero": 1,
           "nom": "Tada Utsukushii Noroi",
           "artiste": "Hak Nakamura",
-          "lien": "https://eudist.animemusicquiz.com/zinrg4.webm"
+          "lien": "https://eudist.animemusicquiz.com/edqjlm.webm"
         },
         {
           "type": "Ending",
           "numero": 2,
           "nom": "Yoru ni Ukabu",
           "artiste": "Hak Nakamura",
-          "lien": "https://eudist.animemusicquiz.com/ho1ozj.webm"
+          "lien": "https://eudist.animemusicquiz.com/uppndi.webm"
         },
         {
           "type": "Ending",
           "numero": 3,
           "nom": "Hikari",
           "artiste": "Hak Nakamura",
-          "lien": "https://eudist.animemusicquiz.com/3jhgu6.webm"
+          "lien": "https://eudist.animemusicquiz.com/km53fs.webm"
         }
       ],
       "genres": [
@@ -50259,7 +50657,7 @@
           "type": "Opening",
           "numero": 1,
           "nom": "Level o Agete Butsuri de Naguru",
-          "artiste": "Kishida Kyoudan &THE Akeboshi Rockets",
+          "artiste": "KISIDA KYODAN & THE AKEBOSI ROCKETS",
           "lien": "https://eudist.animemusicquiz.com/pjre098nx1dmyxcf.webm"
         },
         {

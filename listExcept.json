@@ -121,6 +121,14 @@
             ]
         },
         {
+            "songName": "Black Rover",
+            "artist": "Vickeblanka",
+            "types": [
+                "opening 3",
+                "insert song"
+            ]
+        },
+        {
             "songName": "Gamushara",
             "artist": "Miyuna",
             "types": [
@@ -133,6 +141,14 @@
             "artist": "Kankaku Piero",
             "types": [
                 "opening 6",
+                "insert song"
+            ]
+        },
+        {
+            "songName": "Black Catcher",
+            "artist": "Vickeblanka",
+            "types": [
+                "opening 10",
                 "insert song"
             ]
         },
@@ -505,7 +521,7 @@
             ]
         },
         {
-            "songName": "God only knows Daisanmaku",
+            "songName": "God only knows Dai San Maku",
             "artist": "Oratorio The World God Only Knows",
             "types": [
                 "opening 1",

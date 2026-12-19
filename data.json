@@ -1,6 +1,6 @@
 {
-  "nb_anime": 1188,
-  "nb_musique": 5564,
+  "nb_anime": 1200,
+  "nb_musique": 5607,
   "anime": [
     {
       "nom": "\"Omae Gotoki ga Maou ni Kateru to Omou na\" to Yuusha Party o Tsuihou Sareta node, Outo de Kimama ni Kurashitai",
@@ -3806,7 +3806,7 @@
       "nom": "Black Clover",
       "id": 36880,
       "mal_id": 61967,
-      "nb_musique": 8,
+      "nb_musique": 10,
       "musique": [
         {
           "type": "Opening",
@@ -3821,6 +3821,20 @@
           "nom": "Yellow Brick Road",
           "artiste": "ONE OR EIGHT",
           "lien": "https://eudist.animemusicquiz.com/zmzapl.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Black Catcher",
+          "artiste": "Vickeblanka",
+          "lien": "https://eudist.animemusicquiz.com/f94lef.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Black Rover",
+          "artiste": "Vickeblanka",
+          "lien": "https://eudist.animemusicquiz.com/4ie8a4.webm"
         },
         {
           "type": "Insert Song",
@@ -3866,7 +3880,7 @@
         }
       ],
       "genres": [
-          1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+          1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
       ]
     },
     {
@@ -6015,13 +6029,13 @@
       "nom": "Carino Coni",
       "id": 16147,
       "mal_id": 23721,
-      "nb_musique": 3,
+      "nb_musique": 4,
       "musique": [
         {
           "type": "Ending",
           "numero": 1,
           "nom": "Pizza Pasta Pizza no Uta",
-          "artiste": "MAYA & Z",
+          "artiste": "MAYA & Ƶ",
           "lien": "https://eudist.animemusicquiz.com/lvvoid.webm"
         },
         {
@@ -6037,6 +6051,13 @@
           "nom": "Pizza Pasta Pizza",
           "artiste": "Nikkos Bifaro Vincenzo",
           "lien": "https://eudist.animemusicquiz.com/ox0uzp.webm"
+        },
+        {
+          "type": "Ending",
+          "numero": 4,
+          "nom": "Pizza Pasta Pizza",
+          "artiste": "Ichiro Mizuki",
+          "lien": "https://eudist.animemusicquiz.com/4ie8a4.webm"
         }
       ],
       "genres": [
@@ -10030,6 +10051,80 @@
     },
     {
       "nom": "Dr. Stone: Science Future",
+      "id": 35383,
+      "mal_id": 61322,
+      "nb_musique": 9,
+      "musique": [
+        {
+          "type": "Opening",
+          "numero": 1,
+          "nom": "SUPERNOVA",
+          "artiste": "KANA-BOON",
+          "lien": "https://eudist.animemusicquiz.com/0qxl3c30tyruzwu7.webm"
+        },
+        {
+          "type": "Ending",
+          "numero": 1,
+          "nom": "no man's world",
+          "artiste": "otoha",
+          "lien": "https://eudist.animemusicquiz.com/2tqk5lw5dttft573.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "A New Destination",
+          "artiste": "Aztech from Hybrid Thoughts",
+          "lien": "https://eudist.animemusicquiz.com/cy8p7c.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Ambition of the Dictator",
+          "artiste": "Shayne Holland",
+          "lien": "https://eudist.animemusicquiz.com/cjqlmw.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Get Over",
+          "artiste": "Aztech from Hybrid Thoughts",
+          "lien": "https://eudist.animemusicquiz.com/ww5gnz.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "The Enemy's Identity",
+          "artiste": "Aztech from Hybrid Thoughts",
+          "lien": "https://eudist.animemusicquiz.com/ax334r.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "The Fire",
+          "artiste": "Shayne Holland",
+          "lien": "https://eudist.animemusicquiz.com/12q749.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "The Joy of Science",
+          "artiste": "Aztech from Hybrid Thoughts",
+          "lien": "https://eudist.animemusicquiz.com/t1jg8q.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "The Source of All Mysteries",
+          "artiste": "Aztech from Hybrid Thoughts",
+          "lien": "https://eudist.animemusicquiz.com/unt023.webm"
+        }
+      ],
+      "genres": [
+          1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0
+      ]
+    },
+    {
+      "nom": "Dr. Stone: Science Future",
       "id": 37873,
       "mal_id": 62568,
       "nb_musique": 8,
@@ -12989,7 +13084,7 @@
       "nom": "Gate: Jieitai Kanochi nite, Kaku Tatakaeri",
       "id": 16679,
       "mal_id": 28907,
-      "nb_musique": 3,
+      "nb_musique": 4,
       "musique": [
         {
           "type": "Opening",
@@ -13008,6 +13103,13 @@
         {
           "type": "Insert Song",
           "numero": 0,
+          "nom": "Ankoku Kami no Shito ~ Rory no Theme",
+          "artiste": "Tokyo Konsei Gasshou-dan",
+          "lien": "https://eudist.animemusicquiz.com/qdbw6algfyik0w63.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
           "nom": "Harete☆Kirari",
           "artiste": "Haruko Momoi",
           "lien": "https://eudist.animemusicquiz.com/95dcv8.webm"
@@ -13021,7 +13123,7 @@
       "nom": "Gate: Jieitai Kanochi nite, Kaku Tatakaeri",
       "id": 17831,
       "mal_id": 31637,
-      "nb_musique": 2,
+      "nb_musique": 4,
       "musique": [
         {
           "type": "Opening",
@@ -13036,6 +13138,20 @@
           "nom": "Itsudatte Communication",
           "artiste": "Hisako Kanemoto & Nao Toyama & Risa Taneda",
           "lien": "https://eudist.animemusicquiz.com/e5g7be.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Alnus no Mon -Sousei Shinwa-",
+          "artiste": "Tokyo Konsei Gasshou-dan",
+          "lien": "https://eudist.animemusicquiz.com/1lpowb533i40x35m.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Hardy no Shito Giselle",
+          "artiste": "Tokyo Konsei Gasshou-dan",
+          "lien": "https://eudist.animemusicquiz.com/lxjbflae1f2j8039.webm"
         }
       ],
       "genres": [
@@ -13531,6 +13647,31 @@
       ]
     },
     {
+      "nom": "Gekijouban Hibike! Euphonium: Ensemble Contest-hen",
+      "id": 25753,
+      "mal_id": 51995,
+      "nb_musique": 2,
+      "musique": [
+        {
+          "type": "Opening",
+          "numero": 1,
+          "nom": "Omens of Love",
+          "artiste": "Freshman Wind Orchestra",
+          "lien": "https://eudist.animemusicquiz.com/vp4vyj.webm"
+        },
+        {
+          "type": "Ending",
+          "numero": 1,
+          "nom": "Ensemble",
+          "artiste": "TRUE",
+          "lien": "https://eudist.animemusicquiz.com/onw6la.webm"
+        }
+      ],
+      "genres": [
+          0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0
+      ]
+    },
+    {
       "nom": "Gekijouban Hibike! Euphonium: Kitauji Koukou Suisougaku-bu e Youkoso",
       "id": 18172,
       "mal_id": 31989,
@@ -13674,6 +13815,31 @@
       ],
       "genres": [
           1, 1, 0, 1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0
+      ]
+    },
+    {
+      "nom": "Gekijouban Kimetsu no Yaiba: Mugenjou-hen Dai Isshou - Akaza Sairai",
+      "id": 32858,
+      "mal_id": 59192,
+      "nb_musique": 2,
+      "musique": [
+        {
+          "type": "Opening",
+          "numero": 1,
+          "nom": "Taiyou ga Noboranai Sekai",
+          "artiste": "Aimer",
+          "lien": "https://eudist.animemusicquiz.com/p8q2ui.webm"
+        },
+        {
+          "type": "Ending",
+          "numero": 1,
+          "nom": "Zankoku na Yoru ni Kagayake",
+          "artiste": "LiSA",
+          "lien": "https://eudist.animemusicquiz.com/qs3gda.webm"
+        }
+      ],
+      "genres": [
+          1, 1, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0
       ]
     },
     {
@@ -21753,7 +21919,7 @@
         {
           "type": "Opening",
           "numero": 1,
-          "nom": "God only knows Daisanmaku",
+          "nom": "God only knows Dai San Maku",
           "artiste": "Oratorio The World God Only Knows",
           "lien": "https://eudist.animemusicquiz.com/10x4vi.webm"
         },
@@ -21904,7 +22070,7 @@
         {
           "type": "Ending",
           "numero": 3,
-          "nom": "God only knows Daisanmaku",
+          "nom": "God only knows Dai San Maku",
           "artiste": "Oratorio The World God Only Knows",
           "lien": "https://eudist.animemusicquiz.com/rc4q28.webm"
         },
@@ -22094,7 +22260,7 @@
         {
           "type": "Insert Song",
           "numero": 0,
-          "nom": "God only knows Daisanmaku",
+          "nom": "God only knows Dai San Maku",
           "artiste": "Oratorio The World God Only Knows",
           "lien": "https://eudist.animemusicquiz.com/8i5ymy.webm"
         },
@@ -23102,6 +23268,31 @@
       ]
     },
     {
+      "nom": "Kashita Maryoku wa \"Revo Barai\" de Kyousei Choushuu",
+      "id": 37992,
+      "mal_id": 62922,
+      "nb_musique": 2,
+      "musique": [
+        {
+          "type": "Opening",
+          "numero": 1,
+          "nom": "Risk Rate",
+          "artiste": "BUDDiiS",
+          "lien": "https://eudist.animemusicquiz.com/uecbso.webm"
+        },
+        {
+          "type": "Ending",
+          "numero": 1,
+          "nom": "Iremono",
+          "artiste": "Kotani",
+          "lien": "https://eudist.animemusicquiz.com/ehmzfe.webm"
+        }
+      ],
+      "genres": [
+          1, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+      ]
+    },
+    {
       "nom": "Katainaka no Ossan, Kensei ni Naru",
       "id": 33057,
       "mal_id": 59452,
@@ -23155,7 +23346,7 @@
       "nom": "Katsute Kami Datta Kemono-tachi e",
       "id": 21778,
       "mal_id": 39199,
-      "nb_musique": 3,
+      "nb_musique": 4,
       "musique": [
         {
           "type": "Opening",
@@ -23177,6 +23368,13 @@
           "nom": "Beatrice's Lullaby",
           "artiste": "Saori Hayami",
           "lien": "https://eudist.animemusicquiz.com/mqsfid.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Captain's Creed",
+          "artiste": "Yumiko Tetsu, Chika Higashinaka, Yuka Onishi, Mami Goto, Naoko Taniishi, Eri Hoshino, Noriko Kitamura, Shinobu Hasegawa, Takashi Otsuki, Junya Katayose, Yusuke Ono, Shunsuke Nemoto, Takeshi Murayama, Hidekazu Ishizaki, Naoyuki Takeda, Shigeru Hatakeyama",
+          "lien": "https://eudist.animemusicquiz.com/18k2ebzaf95tn2qd.webm"
         }
       ],
       "genres": [
@@ -26771,6 +26969,38 @@
       ]
     },
     {
+      "nom": "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Kareinaru Musouroku",
+      "id": 38387,
+      "mal_id": 63382,
+      "nb_musique": 3,
+      "musique": [
+        {
+          "type": "Opening",
+          "numero": 1,
+          "nom": "Respawn!!",
+          "artiste": "Tsunomaki Watame",
+          "lien": "https://eudist.animemusicquiz.com/onshxa.webm"
+        },
+        {
+          "type": "Opening",
+          "numero": 2,
+          "nom": "Deux Livres",
+          "artiste": "Honoka Inoue & Maaya Uchida",
+          "lien": "https://eudist.animemusicquiz.com/ysx5pn.webm"
+        },
+        {
+          "type": "Ending",
+          "numero": 1,
+          "nom": "Tokimeki Un Deux Trois♪",
+          "artiste": "Magic Vision Hirome-tai",
+          "lien": "https://eudist.animemusicquiz.com/4n58xn.webm"
+        }
+      ],
+      "genres": [
+          1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+      ]
+    },
+    {
       "nom": "Kyuukyoku Shinka Shita Full Dive RPG ga Genjitsu Yori mo Kuso-Gee Dattara",
       "id": 23820,
       "mal_id": 44276,
@@ -29033,6 +29263,77 @@
           "nom": "Story",
           "artiste": "kotringo",
           "lien": "https://eudist.animemusicquiz.com/qnxysy.webm"
+        }
+      ],
+      "genres": [
+          0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 1, 0
+      ]
+    },
+    {
+      "nom": "Mahoutsukai no Yome Season 2",
+      "id": 26283,
+      "mal_id": 52955,
+      "nb_musique": 2,
+      "musique": [
+        {
+          "type": "Opening",
+          "numero": 1,
+          "nom": "Dear",
+          "artiste": "JUNNA",
+          "lien": "https://eudist.animemusicquiz.com/9zbas9.webm"
+        },
+        {
+          "type": "Ending",
+          "numero": 1,
+          "nom": "Mubansou",
+          "artiste": "edda",
+          "lien": "https://eudist.animemusicquiz.com/ju4u0n.webm"
+        }
+      ],
+      "genres": [
+          0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 1, 0
+      ]
+    },
+    {
+      "nom": "Mahoutsukai no Yome Season 2",
+      "id": 28732,
+      "mal_id": 55742,
+      "nb_musique": 5,
+      "musique": [
+        {
+          "type": "Opening",
+          "numero": 1,
+          "nom": "Nemurasareta Lineage",
+          "artiste": "JUNNA",
+          "lien": "https://eudist.animemusicquiz.com/2xzsr7.webm"
+        },
+        {
+          "type": "Ending",
+          "numero": 1,
+          "nom": "fam",
+          "artiste": "yuyu",
+          "lien": "https://eudist.animemusicquiz.com/ekezm8.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Exotic Station",
+          "artiste": "Jessica",
+          "lien": "https://eudist.animemusicquiz.com/yxe7c5.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "holiday",
+          "artiste": "Sonoko Inoue",
+          "lien": "https://eudist.animemusicquiz.com/rck1tz.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Quiet Choir",
+          "artiste": "Akira Yamamoto",
+          "lien": "https://eudist.animemusicquiz.com/85vokq.webm"
         }
       ],
       "genres": [
@@ -39003,6 +39304,31 @@
       ]
     },
     {
+      "nom": "Romelia Senki",
+      "id": 33491,
+      "mal_id": 59787,
+      "nb_musique": 2,
+      "musique": [
+        {
+          "type": "Opening",
+          "numero": 1,
+          "nom": "Akatsuki ni Naru",
+          "artiste": "Chogakusei",
+          "lien": "https://eudist.animemusicquiz.com/8ey15f.webm"
+        },
+        {
+          "type": "Ending",
+          "numero": 1,
+          "nom": "Nightfall",
+          "artiste": "KOHTA YAMAMOTO feat. Maika Loubté",
+          "lien": "https://eudist.animemusicquiz.com/re49na.webm"
+        }
+      ],
+      "genres": [
+          0, 1, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+      ]
+    },
+    {
       "nom": "Rougo ni Sonaete Isekai de 8-manmai no Kinka o Tamemasu",
       "id": 26137,
       "mal_id": 52461,
@@ -41850,6 +42176,31 @@
       ]
     },
     {
+      "nom": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+      "id": 38274,
+      "mal_id": 63292,
+      "nb_musique": 2,
+      "musique": [
+        {
+          "type": "Opening",
+          "numero": 1,
+          "nom": "Mirai no Ashiato",
+          "artiste": "310",
+          "lien": "https://eudist.animemusicquiz.com/20y6pn.webm"
+        },
+        {
+          "type": "Ending",
+          "numero": 1,
+          "nom": "Fall in Dream",
+          "artiste": "Suupeas",
+          "lien": "https://eudist.animemusicquiz.com/er8pqy.webm"
+        }
+      ],
+      "genres": [
+          0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+      ]
+    },
+    {
       "nom": "Shinjiteita Nakama-tachi ni Dungeon Okuchi de Korosarekaketa ga Gift \"Mugen Gacha\" de Level 9999 no Nakama-tachi o Te ni Irete Moto Party Member to Sekai ni Fukushuu & \"Zamaa!\" Shimasu!",
       "id": 34029,
       "mal_id": 60303,
@@ -42236,6 +42587,38 @@
       ],
       "genres": [
           1, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1, 1, 0, 1, 0, 0, 0, 0
+      ]
+    },
+    {
+      "nom": "Shiotaiou no Satou-san ga Ore ni dake Amai",
+      "id": 38733,
+      "mal_id": 63754,
+      "nb_musique": 3,
+      "musique": [
+        {
+          "type": "Opening",
+          "numero": 1,
+          "nom": "Sugar Salt",
+          "artiste": "Masayoshi Oishi",
+          "lien": "https://eudist.animemusicquiz.com/lkn7dv.webm"
+        },
+        {
+          "type": "Ending",
+          "numero": 1,
+          "nom": "Hatsukoi Reply",
+          "artiste": "HoneyWorks feat. Hoshikawa Sara",
+          "lien": "https://eudist.animemusicquiz.com/13bwkc.webm"
+        },
+        {
+          "type": "Insert Song",
+          "numero": 0,
+          "nom": "Muscle Session",
+          "artiste": "Show Okada",
+          "lien": "https://eudist.animemusicquiz.com/8tug27.webm"
+        }
+      ],
+      "genres": [
+          0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0
       ]
     },
     {
@@ -45611,6 +45994,31 @@
       ]
     },
     {
+      "nom": "Tempal: Item no Chikara",
+      "id": 39790,
+      "mal_id": 64340,
+      "nb_musique": 2,
+      "musique": [
+        {
+          "type": "Opening",
+          "numero": 1,
+          "nom": "SATISFY",
+          "artiste": "Re:name",
+          "lien": "https://eudist.animemusicquiz.com/lchoh1.webm"
+        },
+        {
+          "type": "Ending",
+          "numero": 1,
+          "nom": "Ray of Emotion",
+          "artiste": "TAO",
+          "lien": "https://eudist.animemusicquiz.com/op3ite.webm"
+        }
+      ],
+      "genres": [
+          1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+      ]
+    },
+    {
       "nom": "Temple",
       "id": 26950,
       "mal_id": 54275,
@@ -45988,6 +46396,31 @@
       ],
       "genres": [
           0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0
+      ]
+    },
+    {
+      "nom": "Tensei shita Daiseijo wa, Seijo de Aru Koto o Hitakakusu",
+      "id": 35013,
+      "mal_id": 61153,
+      "nb_musique": 2,
+      "musique": [
+        {
+          "type": "Opening",
+          "numero": 1,
+          "nom": "Flare of Soul",
+          "artiste": "KAYA",
+          "lien": "https://eudist.animemusicquiz.com/s570ff.webm"
+        },
+        {
+          "type": "Ending",
+          "numero": 1,
+          "nom": "STELLAR",
+          "artiste": "UTAHIME DREAM All Stars",
+          "lien": "https://eudist.animemusicquiz.com/x1aw62.webm"
+        }
+      ],
+      "genres": [
+          1, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
       ]
     },
     {

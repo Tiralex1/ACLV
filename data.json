@@ -1,6 +1,6 @@
 {
-  "nb_anime": 1200,
-  "nb_musique": 5607,
+  "nb_anime": 1202,
+  "nb_musique": 5611,
   "anime": [
     {
       "nom": "\"Omae Gotoki ga Maou ni Kateru to Omou na\" to Yuusha Party o Tsuihou Sareta node, Outo de Kimama ni Kurashitai",
@@ -3834,14 +3834,14 @@
           "numero": 0,
           "nom": "Black Rover",
           "artiste": "Vickeblanka",
-          "lien": "https://eudist.animemusicquiz.com/4ie8a4.webm"
+          "lien": "https://eudist.animemusicquiz.com/2plq99.webm"
         },
         {
           "type": "Insert Song",
           "numero": 0,
           "nom": "Black Rover",
-          "artiste": "VK Blanka",
-          "lien": "https://eudist.animemusicquiz.com/2plq99.webm"
+          "artiste": "Vickeblanka",
+          "lien": "https://eudist.animemusicquiz.com/4ie8a4.webm"
         },
         {
           "type": "Insert Song",
@@ -10934,6 +10934,31 @@
       ]
     },
     {
+      "nom": "Eiga Yuru Camp△",
+      "id": 24214,
+      "mal_id": 38475,
+      "nb_musique": 2,
+      "musique": [
+        {
+          "type": "Opening",
+          "numero": 1,
+          "nom": "Sun Is Coming Up",
+          "artiste": "Asaka",
+          "lien": "https://eudist.animemusicquiz.com/bmvpvz.webm"
+        },
+        {
+          "type": "Ending",
+          "numero": 1,
+          "nom": "Mimosa",
+          "artiste": "Eri Sasaki",
+          "lien": "https://eudist.animemusicquiz.com/kzu8oh.webm"
+        }
+      ],
+      "genres": [
+          0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0
+      ]
+    },
+    {
       "nom": "Eiyuu Kyoushitsu",
       "id": 24762,
       "mal_id": 49894,
@@ -12221,6 +12246,31 @@
       ],
       "genres": [
           1, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0
+      ]
+    },
+    {
+      "nom": "Food Court de, Mata Ashita.",
+      "id": 34159,
+      "mal_id": 60508,
+      "nb_musique": 2,
+      "musique": [
+        {
+          "type": "Opening",
+          "numero": 1,
+          "nom": "Mikansei ni Matataite",
+          "artiste": "Oisicle Melonpan",
+          "lien": "https://eudist.animemusicquiz.com/jzar0w9nnmmtzb4x.webm"
+        },
+        {
+          "type": "Ending",
+          "numero": 1,
+          "nom": "Tonari Awase",
+          "artiste": "Hiyori Miyazaki・Yoshino Aoyama",
+          "lien": "https://eudist.animemusicquiz.com/bk1h92tvyb0dg03v.webm"
+        }
+      ],
+      "genres": [
+          0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0
       ]
     },
     {

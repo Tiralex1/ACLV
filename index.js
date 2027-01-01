@@ -43,7 +43,7 @@ class HTMLMusic {
         let br = createSimpleNode("br", {});
         let button = createSimpleNode("button", { "style": "background-color : transparent; border : transparent;" }, "&#9658;");
         button.addEventListener("click", async function () {
-            clickAudio(music.getLien.replace(serveurCatbox[0], serveurCatbox[serveurCatboxChoice]), button);
+            clickAudio(music.getLien, button);
         });
         let tdLien = createSimpleNode("td", { "className": "lien" });
         tdLien.appendChild(a);
@@ -59,7 +59,7 @@ class HTMLMusic {
     get getHTMLAnime() { return this.#htmlAnime; }
     get getTr() { return this.#tr; }
     getTd(ind) { return this.#tds[ind]; }
-    // méthodes
+    // mï¿½thodes
     setBackground(background) {
         if (!typeof background === "string") throw new Error("Illegal Argument (setBackground HTMLMusic)");
         this.#tr.style.backgroundColor = background;
@@ -144,7 +144,7 @@ class HTMLAnime {
         str = str.trim();
         return str;
     }
-    // méthodes
+    // mï¿½thodes
     setBackground(background) {
         if (!typeof background === "string") throw new Error("Illegal Argument (setBackground HTMLAnime)");
         this.#htmlMusics.forEach(htmlMusic => {
@@ -191,7 +191,7 @@ class Anime {
         return this.#tabGenres[ind];
     }
     get getHtml() { return this.#html; }
-    // méthodes
+    // mï¿½thodes
     generateHTML() {
         this.#html = new HTMLAnime(this);
     }
@@ -235,7 +235,7 @@ class ListeAnime {
     get getNbAnime() { return this.#tabAnime.length; }
     get getNbMusic() { return this.#nbMusic; }
     getAnime(i) { return this.#tabAnime[i] }
-    // méthodes
+    // mï¿½thodes
     generateHTML() {
         this.#tabAnime.forEach(anime => {
             anime.generateHTML();
@@ -324,13 +324,6 @@ async function setupListenersFiltrage() {
         radio.addEventListener("change", async function () {
             modifModeAffich();
         })
-    });
-    document.getElementById("AudioChangeServeur").addEventListener("click", function (event) {
-        if (!AudioActuel.paused) clickAudio.button.click();
-        serveurCatboxChoice++;
-        if (serveurCatboxChoice >= serveurCatbox.length) serveurCatboxChoice = 0;
-        AudioActuel.src = "";
-        event.target.value = "ServeurCatbox : " + serveurCatbox[serveurCatboxChoice];
     });
     document.getElementById("inclusOnHoldDropped").addEventListener("click", function () {
         modifUsersData(loadJsonUsers);
@@ -912,11 +905,6 @@ let AudioActuel = new Audio("");
 let stateAudio = 0;
 let inputLectureAuto = document.querySelector("#lecture_auto");
 let lectureAutomatique = inputLectureAuto.checked;
-
-let serveurCatbox = ["nl.catbox.video", "ladist1.catbox.video"];
-let serveurCatboxChoice = 0;
-
-document.getElementById("AudioChangeServeur").value = "ServeurCatbox : " + serveurCatbox[serveurCatboxChoice];
 
 let AffichLien1 = document.getElementById("affich_lien1");
 let AffichLien2 = document.getElementById("affich_lien2");

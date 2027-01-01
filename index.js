@@ -161,7 +161,7 @@ class HTMLAnime {
 
 class Anime {
     // champs
-    #nom; #id; #mal_id; #tabMusic = []; #tabGenres = []; #tabUsers = []; #html;
+    #nom; #id; #mal_id; #saison = ""; #tabMusic = []; #tabGenres = []; #tabUsers = []; #html;
     // constructor
     constructor(nom, id, mal_id, html = null) {
         if (typeof nom === "string" && Number.isInteger(id) && Number.isInteger(mal_id)) {
@@ -177,6 +177,7 @@ class Anime {
     get getId() { return this.#id; }
     get getLien() { return "https://myanimelist.net/anime/" + this.#mal_id; }
     get getMalId() { return this.#mal_id; }
+    get getSaison() { return this.#saison; }
     getMusic(ind) {
         if (!Number.isInteger(ind)) throw new Error("illegal Argument (getMusic Method in Class Anime)");
         return this.#tabMusic[ind];
@@ -225,6 +226,9 @@ class Anime {
     copieGenres(anime) {
         if (!anime instanceof Anime) throw new Error("illegal Argument (copieGenres Method in Class Anime)");
         for (var i = 0; i < TabGenres.length; ++i) this.ajouteUser(anime.getEtatGenre(i));
+    }
+    setSaison(saison) {
+        if (typeof saison === "string") this.#saison = saison;
     }
 }
 
@@ -375,6 +379,7 @@ function setUsersData(data) {
             A.ajouteUser(ok);
         });
     }
+    doCorsRequest("get", "loadJsonSeasons.json", setSeasonsData);
     globalList.generateHTML();
     setupAffich();
     setupFav(fav, favori);
@@ -397,6 +402,31 @@ function modifUsersData(data) {
         });
     }
     filtre();
+}
+
+function setSeasonsData(data) {
+    let saisonsSet = new Set();
+    for (let i = 0; i < globalList.getNbAnime; ++i) {
+        let A = globalList.getAnime(i);
+        if (data[A.getMalId] !== undefined) {
+            A.setSaison(data[A.getMalId]);
+            saisonsSet.add(data[A.getMalId]);
+        }
+    }
+
+    // Tri chronologique inversé (du plus récent au plus ancien)
+    const ordreSaisons = { "Winter": 1, "Spring": 2, "Summer": 3, "Fall": 4 };
+    let saisonsTriees = Array.from(saisonsSet).sort((a, b) => {
+        let [sA, yA] = a.split(" ");
+        let [sB, yB] = b.split(" ");
+        if (yB !== yA) return parseInt(yB) - parseInt(yA);
+        return (ordreSaisons[sB] || 0) - (ordreSaisons[sA] || 0);
+    });
+
+    saisonsTriees.forEach(saison => {
+        let opt = createSimpleNode("option", { "value": saison }, saison);
+        filtreSaisonSelect.appendChild(opt);
+    });
 }
 // ------------------------------Data Traitement Fin-----------------------------------------------------------------------------------------------------------------//
 
@@ -561,12 +591,24 @@ function checkboxListeModif(tabUsersVal) {
     return false;
 }
 
+function filtreSaison(listeFiltreAnime, val) {
+    var listeA = new ListeAnime();
+    for (var i = 0; i < listeFiltreAnime.getNbAnime; ++i) {
+        if (listeFiltreAnime.getAnime(i).getSaison == val) listeA.ajouteAnime(listeFiltreAnime.getAnime(i));
+        else listeFiltreAnime.getAnime(i).getHtml.dechargerAll();
+    }
+    return listeA;
+}
+
 function filtre() {
     let listeFiltreAnime = globalList;
     AffichageFavori = false;
 
     let val = correctString(filtreNomAnimeInput.value);
     if (val != "") { listeFiltreAnime = filtreNomAnime(listeFiltreAnime, val); }
+
+    val = filtreSaisonSelect.value;
+    if (val != "") { listeFiltreAnime = filtreSaison(listeFiltreAnime, val); }
 
     val = filtreTypeMusicSelect.value;
     if (val != "") { listeFiltreAnime = filtreTypeMusic(listeFiltreAnime, val); }
@@ -589,6 +631,7 @@ function filtre() {
     listeFiltre = listeFiltreAnime;
     affichFiltr();
 }
+
 // fin filtrage
 
 async function resetFiltre() {
@@ -605,6 +648,7 @@ async function resetFiltre() {
     T.checked = true;
     Q.checked = true;
     filtreGenresSelect.value = "";
+    filtreSaisonSelect.value = "";
 }
 
 // audio
@@ -865,6 +909,7 @@ async function loadJson(method, url) {
     x.onload = x.onerror = function () {
         let res = x.responseText;
         res = JSON.parse(res);
+        console.log(res);
         setScoreUsers(res);
     }
     x.send();
@@ -900,6 +945,7 @@ let V = document.getElementById("V");
 let T = document.getElementById("T");
 let Q = document.getElementById("Q");
 let filtreGenresSelect = document.getElementById("genres");
+let filtreSaisonSelect = document.getElementById("saison");
 
 let AudioActuel = new Audio("");
 let stateAudio = 0;
